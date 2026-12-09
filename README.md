@@ -1,4 +1,4 @@
-# BonziBuddy para Android 🦍💜
+# Bonzidroid 🦍💜
 
 Recriação do clássico BonziBuddy para Android, trazendo o famoso gorila roxo de volta aos celulares.
 
