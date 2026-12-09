@@ -1,64 +1,49 @@
-# Bonzidroid
+# BonziBuddy para Android 🦍💜
 
-Uma recriação moderna do clássico **BonziBuddy**, o famoso gorila roxo que conversa, conta piadas e interage com o usuário. Desenvolvido para Android, com funcionamento offline e sem os componentes indesejados do programa original.
+Recriação do clássico BonziBuddy para Android, trazendo o famoso gorila roxo de volta aos celulares.
 
-> **Importante:** este projeto não executa o programa original do Windows. O personagem e suas funcionalidades foram recriados nativamente para Android.
+O projeto foi desenvolvido do zero em Java, com base na análise estática do instalador original (`BonziBuddy432.exe`). Não executa o programa original do Windows.
 
-## Sobre o projeto
+## ✨ Funcionalidades
 
-O BonziBuddy original foi desenvolvido para Windows e utiliza tecnologias incompatíveis com Android.
-
-Este projeto surgiu da análise do instalador original e tem como objetivo trazer uma nova versão do assistente para dispositivos Android, preservando sua proposta e personalidade.
-
-## Funcionalidades
-
-- 🦍 Personagem roxo animado com balões de fala.
-- 🗣️ Voz utilizando o sistema de fala do Android.
-- 💬 Conversas por texto.
+- 🦍 Personagem animado com balões de fala.
+- 💬 Conversa por texto.
+- 🗣️ Voz usando TTS do Android.
 - 😂 Piadas e curiosidades.
 - 📖 Histórias e músicas.
 - 🔮 Previsões e dicas.
-- ⏰ Saudações automáticas conforme o horário.
+- 🕐 Saudações automáticas.
 - 📤 Compartilhamento de respostas.
-- 📴 Funcionamento 100% offline.
+- 📴 Funcionamento offline.
 
-## Informações técnicas
+## 🛠️ Informações técnicas
 
-| Item | Informação |
-|---|---|
-| Pacote | `com.bonzibuddy.app` |
-| Linguagem | Java |
-| Android mínimo | 7.0 |
-| Android alvo | 14 |
-| Funcionamento | Offline |
+- **Linguagem:** Java
+- **Pacote:** `com.bonzibuddy.app`
+- **Android mínimo:** 7.0 (API 24)
+- **Android alvo:** 14 (API 34)
+- **APK:** `build/BonziBuddy-debug.apk`
 
+## 📲 Instalação
 
-**Pronto!** Agora você pode usar o BonziBuddy no seu Android.
+1. Acesse a pasta `build/`.
+2. Baixe `BonziBuddy-debug.apk`.
+3. Instale no seu dispositivo Android.
 
-## Limitações atuais
+## 🔨 Compilação
 
-Alguns recursos do BonziBuddy original ainda não estão disponíveis nesta versão:
+Com Gradle:
 
-- Não utiliza o personagem 3D original.
-- A voz é gerada pelo Android.
-- Os jogos originais ainda não foram recriados.
-- Não possui integração com e-mail ou navegador.
-- Ainda precisa de testes em dispositivos reais.
+## 🚧 Futuras melhorias
 
-## Licença
+- Testes em dispositivos reais.
+- Melhorias nas animações.
+- Personagem 3D.
+- Jogos clássicos.
+- Mais diálogos e funcionalidades.
 
-Este projeto utiliza a licença **MIT**. O código pode ser utilizado, modificado e distribuído respeitando os termos da licença.
+## 📄 Licença
 
-Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+Projeto sob licença MIT. Consulte o arquivo `LICENSE`.
 
-**Observação:** a licença não concede direitos sobre a marca BonziBuddy ou materiais de terceiros.
-
-## Créditos e análise
-
-O projeto foi desenvolvido com base em estudos do instalador original do BonziBuddy 4.
-
-Para mais detalhes técnicos, consulte o [relatório de engenharia reversa](analysis/reverse-engineering-report.md).
-
----
-
-**BonziBuddy para Android** — um clássico revisitado para uma nova plataforma.
+**BonziBuddy para Android — um clássico de volta!** 🦍💜
