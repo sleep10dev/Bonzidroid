@@ -31,6 +31,8 @@
         </activity>
         <activity android:name=".OptionsActivity" android:label="Opções do Bonzi"
             android:configChanges="keyboardHidden|uiMode" />
+        <activity android:name=".SpeedupActivity" android:label="Speedup"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize|uiMode" />
         <activity android:name=".browser.BrowserActivity" android:label="Navegador do Bonzi"
             android:windowSoftInputMode="adjustResize|stateHidden"
             android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize|uiMode" />

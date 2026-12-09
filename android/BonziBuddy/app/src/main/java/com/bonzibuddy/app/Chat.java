@@ -6,7 +6,7 @@ import java.util.Locale;
 /** Descobre o que o usuário quer pelas palavras digitadas (mesma ordem de prioridade de antes). */
 public final class Chat {
     public enum Intent {
-        JOKE, FACT, SONG, STORY, FORTUNE, TIME, CHECKERS, SOLITAIRE, JIGSAW, BROWSER, MAIL, OPTIONS,
+        JOKE, FACT, SONG, STORY, FORTUNE, TIME, CHECKERS, SOLITAIRE, JIGSAW, BROWSER, MAIL, OPTIONS, SPEEDUP, UPDATE,
         GREETING, SHARE, DANCE, GOODBYE, ABOUT, HELP, UNKNOWN
     }
 
@@ -27,6 +27,8 @@ public final class Chat {
         if (starts(w, "internet", "navega")) return Intent.BROWSER;
         if (word(w, "opcoes", "opcao", "skin", "skins")) return Intent.OPTIONS;
         if (word(w, "e mail", "email", "emails", "e mails", "correio")) return Intent.MAIL;
+        if (starts(w, "speedup", "speed up", "aceler")) return Intent.SPEEDUP;
+        if (starts(w, "atualiz", "versao nova", "nova versao")) return Intent.UPDATE;
         if (starts(w, "compart")) return Intent.SHARE;
         if (starts(w, "danca", "dance")) return Intent.DANCE;
         if (word(w, "tchau", "bye", "sair")) return Intent.GOODBYE;

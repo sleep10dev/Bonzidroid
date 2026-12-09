@@ -39,19 +39,24 @@ O personagem e suas funcionalidades foram recriados do zero, sem executar o prog
 - [x] Funcionamento offline das funcionalidades locais.
 - [x] Primeira versão release assinada.
 - [x] 33 testes unitários passando.
+- [x] Utilitário Speedup (mede a Internet e limpa o cache do app).
+- [x] Atualização online pelas releases do GitHub.
+- [x] Leitor de e-mail (POP3/SMTP).
+- [x] 19 músicas originais cantadas pelo Bonzi, mais piadas e curiosidades do instalador.
+- [x] Ícone, mesas e desenhos originais extraídos do instalador.
 
 ## 🚧 O que falta desenvolver
 
 - [ ] Testes em dispositivos Android físicos.
-- [ ] Melhorar e ampliar as animações do personagem.
+- [x] Melhorar e ampliar as animações do personagem.
 - [ ] Desenvolver uma representação 3D mais próxima do BonziBuddy original.
 - [ ] Aprimorar a compatibilidade da entrada por voz offline.
-- [ ] Implementar leitor de e-mail (POP3/SMTP).
+- [x] Implementar leitor de e-mail (POP3/SMTP).
 - [ ] Desenvolver skins mais próximas das originais.
-- [ ] Implementar o utilitário Speedup.
-- [ ] Desenvolver um sistema de atualização online.
-- [ ] Investigar possibilidades de extração adicional dos recursos do instalador original.
-- [ ] Melhorar e expandir os jogos.
+- [x] Implementar o utilitário Speedup.
+- [x] Desenvolver um sistema de atualização online.
+- [x] Investigar possibilidades de extração adicional dos recursos do instalador original.
+- [x] Melhorar e expandir os jogos.
 - [ ] Realizar testes gerais de estabilidade e compatibilidade.
 
 ## 📊 Progresso do projeto

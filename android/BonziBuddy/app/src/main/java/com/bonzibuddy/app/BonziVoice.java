@@ -16,6 +16,8 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.Collections;
+import java.util.Iterator;
+import java.util.function.Supplier;
 import java.util.Locale;
 import java.util.Set;
 import java.util.WeakHashMap;
@@ -191,6 +193,21 @@ public final class BonziVoice {
         }
     }
 
+    /** Canta uma música inteira; qualquer fala nova interrompe. */
+    static void sing(Song song) {
+        if (app == null) return;
+        stop();
+        int mine = turn;
+        speaking = true;
+        mouth(0);
+        WORK.execute(() -> {
+            if (mine != turn) return;
+            openEspeak();
+            if (espeak == null) quiet(mine);
+            else playPcm(song.pieces(espeak, "en-us+bonzi"), mine);
+        });
+    }
+
     private static void speakClassic(String text, int who, int wpm, int tone, int mine) {
         if (mine != turn) return;
         openEspeak();
@@ -202,7 +219,11 @@ public final class BonziVoice {
             });
             return;
         }
-        loud(pcm);
+        Iterator<byte[]> once = Collections.singletonList(pcm).iterator();
+        playPcm(() -> once.hasNext() ? once.next() : new byte[0], mine);
+    }
+
+    private static void playPcm(Supplier<byte[]> pieces, int mine) {
         int rate = espeak.sampleRate, chunk = rate / 25 * 2; // 40 ms
         AudioTrack t = null;
         try {
@@ -213,15 +234,18 @@ public final class BonziVoice {
                     .setAudioFormat(new AudioFormat.Builder().setSampleRate(rate)
                             .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
                             .setChannelMask(AudioFormat.CHANNEL_OUT_MONO).build())
-                    .setBufferSizeInBytes(Math.max(min, chunk * 3)).build();
+                    .setBufferSizeInBytes(Math.max(min, chunk * 6)).build();
             t.play();
-            for (int at = 0; at < pcm.length && mine == turn; at += chunk) {
-                int n = Math.min(chunk, pcm.length - at);
-                int shape = shape(pcm, at, n);
-                MAIN.postDelayed(() -> {
-                    if (mine == turn && speaking) mouth(shape);
-                }, 100);
-                if (t.write(pcm, at, n) < 0) break;
+            for (byte[] pcm; mine == turn && (pcm = pieces.get()).length > 0; ) {
+                loud(pcm);
+                for (int at = 0; at < pcm.length && mine == turn; at += chunk) {
+                    int n = Math.min(chunk, pcm.length - at);
+                    int shape = shape(pcm, at, n);
+                    MAIN.postDelayed(() -> {
+                        if (mine == turn && speaking) mouth(shape);
+                    }, 180);
+                    if (t.write(pcm, at, n) < 0) break;
+                }
             }
             if (mine == turn) {
                 t.stop(); // toca o que falta no buffer
@@ -252,7 +276,6 @@ public final class BonziVoice {
         }
         if (count == 0) return;
         double gain = Math.min(12, 13000 / Math.sqrt(sum / count));
-        Log.d("BonziVoice", "ganho " + gain);
         for (int i = 0; i + 1 < pcm.length; i += 2) {
             int v = (pcm[i] & 255) | pcm[i + 1] << 8;
             int out = (int) (32000 * Math.tanh(v * gain / 32000));

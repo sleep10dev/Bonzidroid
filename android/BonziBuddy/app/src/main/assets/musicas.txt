@@ -1,0 +1,4493 @@
+#Meu Oldsmobile alegre
+131 170 Young
+175 130 Jon
+175 170 ee Steele
+165 170 has
+147 170 an
+165 130 Olds
+165 170 mo
+165 130 beel
+131 170 he
+233 130 loves
+233 170 a dear
+220 170 lit
+208 170 uhl
+220 70 girl
+p 200
+131 170 She
+175 130 is
+175 170 the queen
+165 170 of
+147 170 his
+165 130 gas
+165 170 mah
+165 130 sheen
+131 170 she
+233 130 has
+233 170 his heart
+220 170 in
+196 170 a
+175 70 whirl
+p 500
+220 170 Now
+175 130 when
+196 170 they go
+220 170 for
+247 170 a
+262 130 spin
+196 170 you
+196 130 know
+220 170 she
+196 130 tries
+147 170 to
+147 130 learn
+220 170 the
+196 130 aw
+165 170 toe
+165 130 so
+220 170 he
+175 130 lets
+196 170 her steer
+220 170 while
+247 170 he
+294 130 gets
+262 170 her
+247 130 ear
+220 170 and
+196 130 whis
+185 170 pers
+175 130 soft
+147 170 and
+131 130 low
+p 800
+131 130 map
+262 130 Come Come
+233 170 uh
+220 130 way
+131 170 with
+220 130 me
+131 170 lu
+220 130 seal
+p 400
+233 170 in
+220 170 my
+196 130 mare
+147 170 ee
+196 130 Olds
+147 170 mo
+196 130 beel
+p 400
+196 170 Down
+175 170 the
+165 130 road
+262 170 of
+262 130 life
+262 170 we'll
+262 130 fly
+p 200
+131 170 awe
+147 170 toe
+165 170 moe
+175 130 bub
+262 170 ling
+262 130 you
+p 200
+262 170 and
+262 130 I
+p 200
+262 130 To
+233 170 the
+220 130 church
+131 170 we'll
+220 130 swift
+131 170 lee
+220 70 steal
+p 200
+233 170 Then
+220 170 our
+196 130 wed
+147 170 ing
+196 130 bells
+147 170 will
+196 70 peal
+p 200
+196 170 You
+175 170 can
+165 130 go
+262 170 as far
+247 170 as
+262 170 you
+294 130 like
+294 170 with
+220 170 me
+196 170 in
+175 170 my
+196 130 mare
+p 400
+185 130 ree
+196 70 Olds
+p 400
+220 170 mo
+175 130 beel
+p 800
+131 170 They
+175 130 love
+175 170 to spark
+165 170 in
+147 170 the
+165 130 dark
+165 170 old
+165 130 park
+131 170 as
+233 130 they
+233 170 go fly
+220 170 ing
+208 170 uh
+220 70 long
+p 200
+131 170 She
+175 130 says
+175 170 she knows
+165 170 why
+147 170 the
+165 130 mote
+165 170 her
+165 130 goes
+131 170 the
+233 130 spark
+233 170 ers awe
+220 170 ful
+196 170 lee
+175 70 strong
+p 500
+220 170 Each
+175 130 day
+196 170 they spoon
+220 170 to
+247 170 the
+262 130 in
+196 170 gins
+196 130 tune
+220 170 their
+196 130 honey
+147 170 moon
+147 130 will
+220 170 hap
+196 130 en
+165 170 soon
+165 130 He'll
+220 170 win
+175 130 Lu
+196 170 seel with
+220 170 his
+247 170 Olds
+294 130 mo
+262 170 beel
+247 130 and
+220 170 then
+196 130 They
+185 170 el
+175 130 fond
+147 170 lee
+131 130 croon
+p 800
+131 130 map
+262 130 Come Come
+233 170 uh
+220 130 way
+131 170 with
+220 130 me
+131 170 lu
+220 130 seal
+p 400
+233 170 in
+220 170 my
+196 130 mare
+147 170 ee
+196 130 Olds
+147 170 mo
+196 130 beel
+p 400
+196 170 Down
+175 170 the
+165 130 road
+262 170 of
+262 130 life
+262 170 we'll
+262 130 fly
+p 200
+131 170 awe
+147 170 toe
+165 170 moe
+175 130 bub
+262 170 ling
+262 130 you
+p 200
+262 170 and
+262 130 I
+p 200
+262 130 To
+233 170 the
+220 130 church
+131 170 we'll
+220 130 swift
+131 170 lee
+220 70 steal
+p 200
+233 170 Then
+220 170 our
+196 130 wed
+147 170 ing
+196 130 bells
+147 170 will
+196 70 peal
+p 200
+196 170 You
+175 170 can
+165 130 go
+262 170 as far
+247 170 as
+262 170 you
+294 130 like
+294 170 with
+220 170 me
+196 170 in
+175 170 my
+196 130 mare
+p 400
+185 130 ree
+196 70 Olds
+p 400
+220 170 mo
+175 130 beel
+#As calçadas de Nova York
+220 150 Down
+262 190 in
+196 150 front
+220 190 of
+175 150 cay
+220 75 sees
+p 400
+175 150 old
+175 190 brown
+196 190 woo
+175 190 oo
+147 190 den
+175 75 stoop
+p 400
+175 150 On
+175 190 a
+196 190 suh
+175 190 uh
+147 190 mers
+131 190 eve
+175 75 ning
+220 190 we
+220 150 formed
+196 190 a
+147 150 mare
+220 190 ee
+196 150 group
+p 400
+220 150 Boys
+262 190 and
+196 150 girls
+220 190 to
+175 190 geth
+220 75 her
+175 150 we
+175 190 would
+196 190 see
+175 190 hing
+147 190 and
+175 75 waltz
+175 190 While
+175 150 Toe
+196 190 nee
+175 150 played
+147 190 the
+131 190 or
+175 150 ghin
+233 150 on
+220 190 the
+220 150 side
+196 190 walks
+147 150 of
+165 190 New
+175 150 York
+p 800
+262 150 East
+p 100
+220 150 side
+p 200
+196 150 west
+p 100
+165 150 side
+p 100
+196 150 all
+196 190 uh
+147 150 round
+165 190 the
+147 75 town
+175 190 the
+175 150 tots
+175 190 sang
+196 190 ring
+147 190 uh
+147 190 rose
+175 150 ee
+233 150 Lun
+220 190 dun
+220 190 Bridge
+196 150 s fall
+147 190 ing
+196 75 down
+p 400
+220 150 Boys
+262 190 and
+196 150 girls
+220 190 to
+175 190 geth
+220 750 er
+p 400
+175 150 me
+175 190 and
+196 190 mam
+175 190 ee
+147 190 O
+175 75 Rorke
+p 400
+175 150 tripped
+175 190 the
+196 190 lie
+175 190 ite
+147 190 fan
+131 190 tas
+175 150 tik
+233 150 on
+220 190 the
+220 190 side
+196 150 walks
+147 150 of
+165 190 New
+175 75 York
+p 1200
+220 150 That's
+262 190 where
+196 150 Jon
+220 190 ee
+175 150 cay
+220 75 see
+p 200
+175 150 lih
+175 190 til
+196 190 Jih
+175 190 ih
+147 190 me
+175 75 Crow
+p 200
+175 150 Jay
+175 190 kee
+196 190 kraw
+175 190 oss
+147 190 the
+131 190 bay
+175 75 ker
+220 190 who
+220 150 all
+196 190 ways
+147 150 had
+220 190 the
+196 150 dough
+p 200
+220 150 prih
+262 190 tee
+196 150 nel
+220 190 lee
+175 190 Shan
+220 75 nun
+175 150 dude
+175 190 as
+196 190 light
+175 190 as
+147 190 uh
+175 75 cork
+175 190 she
+175 150 first
+196 190 picked
+175 150 up
+147 190 the
+131 190 waltz
+175 150 step
+233 150 on
+220 190 the
+220 150 side
+196 190 walks
+147 150 of
+165 190 New
+175 150 York
+p 800
+262 150 East
+p 100
+220 150 side
+p 200
+196 150 west
+p 100
+165 150 side
+p 100
+196 150 all
+196 190 uh
+147 150 round
+165 190 the
+147 75 town
+175 190 the
+175 150 tots
+175 190 sang
+196 190 ring
+147 190 uh
+147 190 rose
+175 150 ee
+233 150 Lun
+220 190 dun
+220 190 Bridge
+196 150 s fall
+147 190 ing
+196 75 down
+p 400
+220 150 Boys
+262 190 and
+196 150 girls
+220 190 to
+175 190 geth
+220 750 er
+p 400
+175 150 me
+175 190 and
+196 190 mam
+175 190 ee
+147 190 O
+175 75 Rorke
+p 400
+175 150 tripped
+175 190 the
+196 190 lie
+175 190 ite
+147 190 fan
+131 190 tas
+175 150 tik
+233 150 on
+220 190 the
+220 190 side
+196 150 walks
+147 150 of
+165 190 New
+175 75 York
+p 1200
+220 150 Things
+262 190 have
+196 150 changed
+220 190 since
+175 150 that
+220 75 time
+p 200
+175 150 some
+175 190 are
+196 190 uh
+175 190 up
+147 190 in
+147 190 map
+175 75 G G
+p 200
+175 150 Uth
+175 190 ers
+196 190 they
+175 190 are
+147 190 wand
+131 190 ring
+175 75 but
+220 190 they
+220 150 all
+196 190 feel
+147 150 just
+220 190 like
+196 150 me
+p 400
+220 150 They'd
+262 190 part
+196 150 with
+220 190 all
+175 190 they've
+220 75 got
+175 150 could
+175 190 they
+196 190 whuh
+175 190 unce
+147 190 more
+175 75 walk
+175 190 with
+175 150 their
+196 190 best
+175 150 girl
+147 190 and
+131 190 have a
+175 150 twirl
+233 150 on
+220 190 the
+220 150 side
+196 190 walks
+147 150 of
+165 190 New
+175 150 York
+p 800
+262 150 East
+p 100
+220 150 side
+p 200
+196 150 west
+p 100
+165 150 side
+p 100
+196 150 all
+196 190 uh
+147 150 round
+165 190 the
+147 75 town
+175 190 the
+175 150 tots
+175 190 sang
+196 190 ring
+147 190 uh
+147 190 rose
+175 150 ee
+233 150 Lun
+220 190 dun
+220 190 Bridge
+196 150 s fall
+147 190 ing
+196 75 down
+p 400
+220 150 Boys
+262 190 and
+196 150 girls
+220 190 to
+175 190 geth
+220 750 er
+p 400
+175 150 me
+175 190 and
+196 190 mam
+175 190 ee
+147 190 O
+175 75 Rorke
+p 400
+175 150 tripped
+175 190 the
+196 190 lie
+175 190 ite
+147 190 fan
+131 190 tas
+175 150 tik
+233 150 on
+220 190 the
+220 190 side
+196 150 walks
+147 150 of
+165 190 New
+175 75 York
+#Minha Rosa irlandesa
+123 240 If
+131 240 you
+147 160 lihs
+165 160 sin
+185 160 I'll
+196 160 sing
+247 160 you
+220 160 a sweet
+196 160 lih
+165 160 tuhl
+196 120 song
+123 240 of
+131 240 a
+147 160 Flouw
+165 160 wir
+196 160 that's
+220 160 now
+247 160 drooped
+p 200
+220 240 and
+220 60 dead
+p 400
+131 240 Yet
+131 240 it's
+147 160 dear
+165 160 her
+185 160 to
+196 160 me
+247 160 yes
+220 160 than all
+196 160 of
+165 160 its
+196 120 mates
+123 240 all
+147 240 though
+147 160 each
+165 160 holds
+196 160 ihl
+220 160 oft
+196 160 it's
+p 200
+185 240 proud
+196 60 head
+p 400
+247 160 Twas
+220 160 gihv
+247 160 en
+262 160 to
+262 120 me
+247 240 by
+220 240 uh
+196 160 girl
+220 160 that
+247 160 I
+123 120 know
+123 160 since we've
+123 160 met
+220 160 faith
+196 160 I've
+165 160 known
+185 160 no
+196 160 re
+220 60 pose
+p 400
+123 240 chee
+131 240 is
+147 160 dear
+165 160 her
+185 160 by
+196 160 far
+247 160 than
+220 160 the world's
+196 160 bright
+165 160 ust
+196 120 star
+123 240 and
+131 240 I
+147 240 call
+165 240 her
+196 240 my
+220 160 wild
+196 160 I
+185 160 rish
+196 60 rose
+p 800
+147 160 My
+247 50 wild
+247 120 I
+220 160 rish
+196 50 rose
+p 200
+185 160 the
+196 160 sweet
+196 120 ust
+185 120 flower
+165 160 that
+147 50 grows
+p 200
+123 240 You may
+131 160 search
+147 160 ehv
+165 160 ree
+147 120 where
+123 160 but
+131 160 none
+147 160 can
+165 160 come
+147 120 pare
+220 240 with
+196 240 my
+165 120 wild
+p 200
+247 60 I
+220 160 rish
+220 60 rose
+p 800
+147 160 My
+247 60 wild
+247 120 I
+220 160 rish
+196 60 rose
+p 200
+185 160 the
+196 160 dear
+196 120 ust
+185 120 flower
+165 160 that
+147 60 grows
+p 200
+123 240 And some
+131 160 day
+147 160 for
+165 160 my
+147 120 sake
+123 160 she
+131 160 may
+147 160 let
+165 160 me
+147 120 take
+147 160 the
+165 160 bloom
+185 160 from
+196 160 my wild
+220 90 I
+p 200
+196 240 rish
+196 40 roooooooooooose
+p 1400
+123 240 They
+131 240 may
+147 160 sing
+165 160 of
+185 160 their
+196 160 rose
+247 160 es
+220 160 which by
+196 160 uth
+165 160 er
+196 120 names
+123 240 they
+131 240 would
+147 160 smell
+165 160 just
+196 160 as
+220 160 sweet
+247 160 lee
+p 200
+220 240 they
+220 60 say
+p 400
+131 240 But
+131 240 I
+147 160 know
+165 160 that
+185 160 my
+196 160 dear
+247 160 rose
+220 160 would nehv
+196 160 her
+165 160 con
+196 120 sent
+123 240 to
+147 240 have
+147 160 that
+165 160 sweet
+196 160 name
+220 160 tay
+196 160 kin
+p 200
+185 240 uh
+196 60 way
+p 400
+247 160 Her
+220 160 glan
+247 160 sez
+262 160 are
+262 120 shy
+247 240 just
+220 240 when
+196 160 air
+220 160 I
+247 160 pass
+123 120 by
+123 160 at the
+123 160 bow
+220 160 wer
+196 160 where
+165 160 my
+185 160 true
+196 160 love
+220 60 grows
+p 400
+123 240 And
+131 240 my
+147 160 one
+165 160 wish
+185 160 has
+196 160 been
+247 160 that
+220 160 someday
+196 160 I
+165 160 may
+196 120 win
+123 240 the
+131 240 dear
+147 160 heart
+165 160 of
+196 160 my
+220 160 wild
+196 160 I
+185 160 rish
+196 60 rose
+p 800
+147 160 My
+247 50 wild
+247 120 I
+220 160 rish
+196 50 rose
+p 200
+185 160 the
+196 160 sweet
+196 120 ust
+185 120 flower
+165 160 that
+147 50 grows
+p 200
+123 240 You may
+131 160 search
+147 160 ehv
+165 160 ree
+147 120 where
+123 160 but
+131 160 none
+147 160 can
+165 160 come
+147 120 pare
+220 240 with
+196 240 my
+165 120 wild
+p 200
+247 60 I
+220 160 rish
+220 60 rose
+p 800
+147 160 My
+247 60 wild
+247 120 I
+220 160 rish
+196 60 rose
+p 200
+185 160 the
+196 160 dear
+196 120 ust
+185 120 flower
+165 160 that
+147 60 grows
+p 200
+123 240 And some
+131 160 day
+147 160 for
+165 160 my
+147 120 sake
+123 160 she
+131 160 may
+147 160 let
+165 160 me
+147 120 take
+147 160 the
+165 160 bloom
+185 160 from
+196 160 my wild
+220 90 I
+p 200
+196 240 rish
+196 40 roooooooooooose
+#Cindy
+262 160 You
+294 160 awe
+262 160 uh
+220 160 see
+p 200
+220 240 my
+196 160 Sin
+175 120 dee
+262 160 she
+294 160 lives
+262 160 uh
+220 160 way
+262 160 down
+262 120 south
+p 400
+262 160 Now
+294 160 she's
+262 160 so
+220 160 sweet the
+196 160 hun
+175 160 nee bees
+p 200
+175 240 they
+220 160 swarm
+196 160 uh
+175 160 round
+147 160 her
+175 120 mouth
+p 400
+262 160 The
+294 160 first
+262 160 I
+220 160 seen
+p 200
+220 240 my
+196 160 Sin
+175 120 dee
+262 160 a
+294 160 stan
+262 160 din
+220 160 in
+262 160 the
+262 120 door
+p 400
+262 160 Her
+294 160 shoes
+262 160 and
+220 160 stock
+220 160 ins
+196 160 in
+175 160 her hand
+p 200
+175 240 her
+220 160 feet
+196 160 spread
+175 160 round
+147 160 the
+175 100 floor
+p 800
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 160 dee
+175 240 Git uh
+175 160 long
+131 160 home
+131 160 Sin
+p 200
+131 240 dee
+110 160 Sin
+131 160 dee
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 240 dee I'll
+220 160 marry
+262 160 you
+233 240 suh
+196 240 um
+175 120 daay
+p 1200
+262 160 I
+294 160 wish
+262 160 I
+220 160 was
+p 200
+220 240 an
+196 160 ap
+175 120 ehl
+262 160 a
+294 160 hang
+262 160 in
+220 160 on
+262 160 a
+262 120 tree
+p 400
+262 160 An
+294 160 ehv
+262 160 ree
+220 160 time that
+196 160 Sin
+175 160 dee passed
+175 240 She'd
+220 160 take
+196 160 a
+175 160 bite
+147 160 of
+175 120 me
+p 400
+262 160 If
+294 160 I
+262 160 were
+220 160 made
+p 200
+220 240 of
+196 160 shug
+175 120 er
+262 160 a
+294 160 stan
+262 160 din
+220 160 in
+262 160 the
+262 120 town
+p 400
+262 160 Then
+294 160 ehv
+262 160 ree
+220 160 time
+220 160 my
+196 160 Sin
+175 160 dee passed
+p 200
+175 240 I'd
+220 160 shake
+196 160 some
+175 160 shug
+147 160 er
+175 100 down
+p 800
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 160 dee
+175 240 Git uh
+175 160 long
+131 160 home
+131 160 Sin
+p 200
+131 240 dee
+110 160 Sin
+131 160 dee
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 240 dee I'll
+220 160 marry
+262 160 you
+233 240 suh
+196 240 um
+175 120 day
+p 1200
+262 160 My
+294 160 Sin
+262 160 dee
+220 160 got
+p 200
+220 240 re
+196 160 lihj
+175 120 un
+262 160 she
+294 160 had
+262 160 it
+220 160 once
+262 160 be
+262 120 fore
+p 400
+262 160 But
+294 160 when
+262 160 she
+220 160 heard my
+196 160 ole
+175 160 ban joe
+p 200
+175 240 she
+220 160 leaped
+196 160 up
+175 160 on
+147 160 the
+175 120 floor
+p 400
+262 160 She
+294 160 kissed
+262 160 me
+220 160 and
+p 200
+220 240 she
+196 160 hugged
+175 120 me
+262 160 she
+294 160 called
+262 160 me
+220 160 shug
+262 160 er
+262 120 plum
+p 400
+262 160 She
+294 160 hugged
+262 160 so
+220 160 tight
+220 160 I
+196 160 hard
+175 160 lee breathed
+p 200
+175 240 I
+220 160 thought
+196 160 my
+175 160 time
+147 160 had
+175 100 come
+p 800
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 160 dee
+175 240 Git uh
+175 160 long
+131 160 home
+131 160 Sin
+p 200
+131 240 dee
+110 160 Sin
+131 160 dee
+175 240 Git uh
+175 160 long
+147 120 home
+147 160 Sin
+p 200
+131 240 dee
+147 160 Sin
+175 240 dee I'll
+220 160 marry
+262 160 you
+233 240 suh
+196 240 um
+175 120 daaaaay
+#Meu bem mais doce
+117 130 Sweet
+131 130 ihsed
+156 130 lih
+196 130 tuhl
+233 130 fel
+233 90 ow
+p 500
+117 130 ehv
+131 130 ree
+156 130 buh
+196 130 tee
+233 70 nohs
+233 130 don't
+262 130 no
+233 130 what
+196 130 to
+175 130 call
+156 130 him
+175 130 but
+196 130 he's
+175 130 mighty like a
+233 70 rose
+p 500
+117 130 look
+131 130 in
+156 130 at
+196 130 his
+233 130 mom
+233 90 ee
+117 130 with eyes
+131 130 so
+156 130 shine
+196 130 ee
+233 70 blue
+233 130 makes
+262 130 you
+233 130 think
+196 130 that
+175 130 heh
+156 130 ven
+175 130 is
+185 130 a
+131 130 comin
+147 130 close
+p 400
+156 210 to
+156 70 yoooo
+p 800
+196 130 When he's there a
+208 90 sleepin
+208 130 in
+165 130 his
+175 130 lih
+185 130 tul
+196 70 place
+p 400
+196 130 think
+196 130 I see the
+208 90 angels
+208 130 look
+165 130 ing
+175 130 through
+185 130 the
+196 70 lace
+196 130 When
+262 130 the
+196 130 dark
+262 130 is
+233 130 fall
+196 130 in
+233 130 fall
+196 130 in when
+156 130 the
+196 130 shad
+156 130 ohs
+196 70 creep
+p 400
+196 130 then
+262 130 they
+196 130 come
+262 130 on
+233 90 tip
+196 130 toe to kiss
+156 130 him in
+147 130 his
+147 90 sleeeep
+117 130 Sweet
+131 130 ihsed
+156 130 lih
+196 130 tuhl
+233 130 fel
+233 90 ow
+p 500
+117 130 ehv
+131 130 ree
+156 130 buh
+196 130 tee
+233 70 nohs
+233 130 don't
+262 130 no
+233 130 what
+196 130 to
+175 130 call
+156 130 him
+175 130 but
+196 130 he's
+175 130 mighty like a
+233 70 rose
+p 500
+117 130 look
+131 130 in
+156 130 at
+196 130 his
+233 130 mom
+233 90 ee
+117 130 with eyes
+131 130 so
+156 130 shine
+196 130 ee
+233 70 blue
+233 130 makes
+262 130 you
+233 130 think
+196 130 that
+175 130 heh
+156 130 ven
+175 130 is
+185 130 a
+131 130 comin
+147 130 close
+p 400
+156 210 to
+156 70 yoooooooo
+#Belo sonhador
+262 190 beu
+247 190 tih
+262 190 ful
+196 110 dree
+165 110 mer
+147 190 wake
+139 190 un
+147 190 to
+220 70 me
+p 400
+196 190 star
+247 190 light
+220 190 and dew
+196 190 drops
+175 190 are wait
+165 190 ing
+147 190 for
+165 70 theeeeee
+p 400
+262 190 Sounds
+247 190 of
+262 190 the
+196 110 rude
+165 110 world
+147 190 heard
+139 190 in
+147 190 the
+220 70 day
+p 400
+196 190 lulled
+247 190 by
+220 190 the moon
+196 190 light
+175 190 have all
+165 190 passed
+131 40 awaaay
+p 400
+196 190 Beu
+175 190 tih
+147 190 ful
+123 110 dree
+220 110 mer
+220 190 queen
+196 190 of
+165 190 my
+131 70 song
+p 400
+262 190 list
+247 190 while
+262 190 I
+220 110 woo
+294 110 thee
+262 190 with
+247 190 soft
+262 190 mel
+220 190 oh
+196 70 dee
+p 400
+262 190 Gone
+247 190 are
+262 190 the
+196 110 cares
+165 110 of
+147 190 life's
+139 190 biz
+147 190 ee
+220 70 throng
+p 400
+196 190 Beu
+247 190 fih
+220 190 ful dree
+196 190 mer
+175 190 awake
+165 190 un
+147 190 to
+165 70 meeeeee
+p 400
+220 190 Beu
+247 190 tih
+262 190 ful dream
+196 190 mer
+165 190 a
+175 190 wake
+165 190 un
+147 190 to
+131 70 meeee
+p 1200
+262 190 beu
+247 190 tih
+262 190 ful
+196 110 dree
+165 110 mer
+147 190 out
+139 190 on
+147 190 the
+220 70 sea
+p 400
+196 190 Mer
+247 190 maides
+220 190 are chant
+196 190 ing
+175 190 the wild
+165 190 Lor
+147 190 uh
+165 70 leeeeee
+p 400
+262 190 Oh
+247 190 ver
+262 190 the
+196 110 stream
+165 110 let
+147 190 vay
+139 190 pers
+147 190 are
+220 70 borne
+p 400
+196 190 Wait
+247 190 ing
+220 190 to fade
+196 190 at
+175 190 the bright
+165 190 coming
+131 40 morn
+p 400
+196 190 Beu
+175 190 tih
+147 190 ful
+123 110 dree
+220 110 mer
+220 190 beam
+196 190 on
+165 190 my
+131 70 heart
+p 400
+262 190 een
+247 190 as
+262 190 the
+220 110 morn
+294 110 on
+262 190 the
+247 190 stream
+262 190 let
+220 190 and
+196 70 sea
+p 400
+262 190 Then
+247 190 will
+262 190 all
+196 110 clouds
+165 110 of
+147 190 sahr
+139 190 row
+147 190 de
+220 70 part
+p 400
+196 190 Beu
+247 190 fih
+220 190 ful dree
+196 190 mer
+175 190 awake
+165 190 un
+147 190 to
+165 70 meeeeee
+p 400
+220 190 Beu
+247 190 tih
+262 190 ful dream
+196 190 mer
+165 190 a
+175 190 wake
+165 190 un
+147 190 to
+131 70 meeee
+#Brilha, brilha, estrelinha
+147 110 Twinkle
+220 110 twinkle
+247 110 little
+220 90 star
+196 110 how I
+185 110 wonder
+165 110 what you
+147 90 are
+p 400
+220 110 up uh
+196 110 buv thuh
+185 110 world so
+165 90 high
+220 110 like a
+196 110 diamond
+185 110 in thuh
+165 90 sky
+147 110 Twinkle
+220 110 twinkle
+247 110 little
+220 90 star
+196 110 how I
+185 110 wonder
+165 110 what you
+147 90 are
+p 1000
+147 110 When the
+220 110 blazing
+247 110 sun is
+220 90 gone
+196 110 when he
+185 110 nothing
+165 110 shines uh
+147 90 pon
+p 400
+220 110 Then you
+196 110 show your
+185 110 little
+165 90 light
+220 110 twinkle
+196 110 twinkle
+185 110 all thuh
+165 90 night
+147 110 Twinkle
+220 110 twinkle
+247 110 little
+220 90 star
+196 110 how I
+185 110 wonder
+165 110 what you
+147 90 are
+p 1000
+147 110 Then the
+220 110 Travler
+247 110 in the
+220 90 dark
+196 110 thanks you
+185 110 for your
+165 110 tiny
+147 90 spark
+p 400
+220 110 He could
+196 110 not see
+185 110 where to
+165 90 go
+220 110 if you
+196 110 did not
+185 110 twinkle
+165 90 so
+147 110 Twinkle
+220 110 twinkle
+247 110 little
+220 90 star
+196 110 how I
+185 110 wonder
+165 110 what you
+147 90 are
+#Hora do verão
+147 240 There's a
+147 160 time
+123 160 in
+165 160 each
+131 120 year
+131 240 that
+165 160 we
+147 160 all
+123 160 ways
+165 160 hold
+147 120 dear
+p 400
+196 160 good
+220 120 old
+196 160 sum
+165 120 her
+147 90 tiime
+147 240 With the
+147 160 birds
+123 160 and
+165 160 the
+147 160 tree
+123 160 ees
+165 160 and
+147 160 sweet
+123 160 sen
+131 160 tud
+147 160 bree
+165 120 zes
+185 160 good
+185 120 old suh
+139 120 um
+165 160 mer
+220 90 tiime
+147 240 When your
+147 160 day's
+123 160 work
+165 160 is
+147 160 oh
+123 160 ver
+165 160 then
+147 160 you
+123 160 are
+165 160 in
+147 160 clo
+123 160 ver
+147 160 and
+165 160 life
+147 240 is
+165 160 one
+196 160 bu
+165 160 tif
+196 160 ul
+147 90 ryeme
+p 500
+147 160 No
+165 160 truh
+185 160 bul
+165 160 ann
+147 160 oy
+123 160 ing
+147 160 each
+165 160 one
+185 160 is
+196 160 en
+165 160 joy
+147 160 ing
+165 160 the
+185 160 good
+185 120 old
+196 160 sum
+165 120 her
+220 90 tiime
+p 200
+147 160 In
+165 160 the
+147 160 good
+123 120 old
+147 120 suh
+123 120 um
+196 160 mer
+247 90 tiime
+220 160 in
+196 160 the good
+220 120 old
+196 120 sum
+165 160 er
+147 90 tiime
+123 120 stroll
+147 160 ing
+196 120 thru
+123 120 oo
+220 160 the
+247 120 shade
+220 160 ee
+196 120 lanes
+p 400
+220 120 wih
+139 120 ith
+247 160 your
+220 120 bay
+139 120 ay
+247 160 bee
+196 90 miine
+p 500
+147 160 You
+123 120 hold
+147 160 her
+196 120 hand
+220 160 and
+247 120 she
+220 160 holds
+196 120 yours
+196 160 and
+196 120 that's
+220 160 a
+196 160 vair
+165 160 ee
+196 160 good
+147 90 siin
+147 160 that
+123 120 she's
+147 160 your
+196 120 too
+123 120 ooht
+220 160 see
+247 120 woot
+100 160 seeee
+196 120 in
+139 120 thuh
+165 160 good
+196 120 old
+196 120 sum
+220 160 her
+196 120 tiiiiiime
+p 1200
+147 240 Oh to
+147 160 swim
+123 160 in
+165 160 the
+131 120 pool
+131 240 you'd
+165 160 play
+147 160 hook
+123 160 ee
+165 160 from
+147 120 school
+p 400
+196 160 good
+220 120 old
+196 160 sum
+165 120 her
+147 90 tiime
+147 240 You'd
+147 160 play
+123 160 ring
+165 160 a
+147 160 rose
+123 160 see
+165 160 with
+147 160 Jim
+123 160 kate
+131 160 and
+147 160 jo
+165 120 see
+185 160 good
+185 120 old suh
+139 120 um
+165 160 mer
+220 90 tiime
+147 240 Those are
+147 160 days
+123 160 full
+165 160 of
+147 160 pleh
+123 160 sure
+165 160 we
+147 160 now
+123 160 fond
+165 160 lee
+147 160 treh
+123 160 sure
+147 160 when
+165 160 we
+147 240 nehv
+165 160 her
+196 160 throught
+165 160 it
+196 160 uh
+147 90 crime
+p 500
+147 160 To
+165 160 go
+185 160 steal
+165 160 ing
+147 160 chair
+123 160 ees
+147 160 with
+165 160 face
+185 160 brown
+196 160 as
+165 160 bare
+147 160 ees
+165 160 In the
+185 160 good
+185 120 old
+196 160 sum
+165 120 her
+220 90 tiime
+p 200
+147 160 In
+165 160 the
+147 160 good
+123 120 old
+147 120 suh
+123 120 um
+196 160 mer
+247 90 tiime
+220 160 in
+196 160 the good
+220 120 old
+196 120 sum
+165 160 er
+147 90 tiime
+123 120 stroll
+147 160 ing
+196 120 thru
+123 120 oo
+220 160 the
+247 120 shade
+220 160 ee
+196 120 lanes
+p 400
+220 120 wih
+139 120 ith
+247 160 your
+220 120 bay
+139 120 ay
+247 160 bee
+196 90 miine
+p 500
+147 160 You
+123 120 hold
+147 160 her
+196 120 hand
+220 160 and
+247 120 she
+220 160 holds
+196 120 yours
+196 160 and
+196 120 that's
+220 160 a
+196 160 vair
+165 160 ee
+196 160 good
+147 90 siin
+147 160 that
+123 120 she's
+147 160 your
+196 120 too
+123 120 ooht
+220 160 see
+247 120 woot
+100 160 seeee
+196 120 in
+139 120 thuh
+165 160 good
+196 120 old
+196 120 sum
+220 160 her
+196 120 tiiiiiime
+#Meu bebê
+185 190 I've got
+165 250 a
+185 190 lih
+165 250 tul
+185 190 bay
+165 250 bee
+185 190 but
+220 250 she's
+247 110 out
+185 110 of sight
+p 200
+147 190 I talk
+147 250 to
+147 190 her
+147 250 uh
+139 190 cross
+147 250 the
+139 190 tel
+147 250 eh
+196 70 phone
+p 1000
+185 190 I've
+196 190 nehv
+185 250 er
+196 190 seen
+185 250 ma
+196 190 hun
+185 250 ee
+196 190 but
+220 250 she's
+277 110 mine
+196 110 all right
+p 400
+185 190 so
+165 190 take
+156 190 my
+165 190 tip
+147 250 and
+165 190 leave
+147 250 this
+165 190 gal
+165 250 uh
+185 70 lone
+p 1000
+165 190 ehv
+165 250 ree
+185 190 sing
+165 250 gul
+185 190 morn
+165 250 ing
+185 190 you
+220 250 will
+247 110 hear
+185 110 me yell
+p 200
+185 110 map
+147 190 Hey Hey
+185 190 sen
+185 250 tral
+165 190 fix
+185 250 me
+247 190 up
+247 250 a
+247 190 long
+247 250 the
+247 70 liine
+p 400
+247 190 He
+247 250 kuh
+247 190 nects
+247 250 me
+233 190 with
+247 250 mah
+277 190 hun
+277 250 ee
+233 190 then
+233 250 I
+220 110 ring
+185 110 the
+196 110 bell
+185 190 and
+165 190 this
+185 250 is
+165 190 what
+185 250 I
+165 190 say
+185 250 to
+165 250 bay
+247 250 beeeeee
+220 50 mine
+p 1200
+220 50 map
+220 190 Hel
+247 110 oh Hello
+220 190 mah
+247 110 bay
+220 110 bee
+185 190 hel
+196 110 oh
+185 190 mah
+196 110 hun
+185 110 ee
+165 190 hel
+185 110 oh
+165 190 mah
+185 110 rag
+165 110 time
+123 50 gal
+p 400
+185 210 Send
+165 190 me
+156 190 a
+185 190 kiss
+165 190 by
+139 50 wire
+147 210 bay
+185 110 bee
+220 190 my
+277 190 heart's
+247 190 on
+220 50 fire
+p 200
+220 50 map
+220 210 If If
+247 190 you
+220 190 ree
+247 190 fuse
+220 190 me
+185 190 hun
+196 190 ee
+185 190 you'll
+196 190 lose
+185 190 me
+165 110 then
+185 190 you'll
+165 190 be
+185 110 left
+165 110 uh
+123 110 lone
+123 110 Oh
+139 110 bay
+147 110 bee
+185 190 tel
+185 210 eh
+165 70 phone
+156 190 and
+185 190 tell
+165 190 me
+185 190 I'm
+165 190 your
+147 190 own
+p 200
+220 190 Hel
+247 110 oh
+220 190 Hel
+247 110 oh
+220 190 Hel
+247 110 oh
+220 110 there
+147 20 own
+185 190 This morn
+165 250 ing
+185 190 through
+165 250 the
+185 190 phone
+165 250 she
+185 190 said
+220 250 her
+247 110 name
+185 110 was Bess
+p 200
+147 190 and now
+147 250 I
+147 190 kind
+147 250 of
+139 190 know
+147 250 where
+139 190 I
+147 250 m
+196 70 at
+p 1000
+185 190 I'm sat
+196 190 is
+185 250 fied
+196 190 be
+185 250 cause
+196 190 I've
+185 250 got
+196 190 my
+220 250 bay
+277 110 bees
+196 110 address
+p 400
+185 190 here
+165 190 paste
+156 190 ed
+165 190 in
+147 250 the
+165 190 line
+147 250 ing
+165 190 of
+165 250 my
+185 70 hat
+p 1000
+165 190 I'm
+165 250 might
+185 190 ee
+165 250 scared
+185 190 be
+165 250 cause
+185 190 if
+220 250 the
+247 110 wires
+185 110 get crost
+p 200
+147 190 twill
+185 190 sehp
+185 250 er
+165 190 ate
+185 250 me
+247 190 from
+247 250 ma
+247 190 bay
+247 250 bee
+247 70 miine
+p 400
+247 190 then
+247 250 some
+247 190 uth
+247 250 er
+233 190 man
+247 250 will
+277 190 win
+277 250 her
+233 190 and
+233 250 my
+220 110 game
+185 110 is
+196 110 lost
+185 190 and
+165 190 so
+185 250 each
+165 190 day
+185 250 I
+165 190 shout
+185 250 uh
+165 250 long
+247 250 the
+220 50 line
+p 1200
+220 50 map
+220 190 Hel
+247 110 oh Hello
+220 190 mah
+247 110 bay
+220 110 bee
+185 190 hel
+196 110 oh
+185 190 mah
+196 110 hun
+185 110 ee
+165 190 hel
+185 110 oh
+165 190 mah
+185 110 rag
+165 110 time
+123 50 gal
+p 400
+185 210 Send
+165 190 me
+156 190 a
+185 190 kiss
+165 190 by
+139 50 wire
+147 210 bay
+185 110 bee
+220 190 my
+277 190 heart's
+247 190 on
+220 50 fire
+p 200
+220 50 map
+220 210 If If
+247 190 you
+220 190 ree
+247 190 fuse
+220 190 me
+185 190 hun
+196 190 ee
+185 190 you'll
+196 190 lose
+185 190 me
+165 110 then
+185 190 you'll
+165 190 be
+185 110 left
+165 110 uh
+123 110 lone
+123 110 Oh
+139 110 bay
+147 110 bee
+185 190 tel
+185 210 eh
+165 70 phone
+156 190 and
+185 190 tell
+165 190 me
+185 190 I'm
+165 190 your
+147 190 oooooooohwn
+#Meus sapatos dourados
+175 210 Oh
+196 210 my
+220 130 golden
+220 210 slip
+196 210 pers
+175 210 they
+196 210 are
+220 130 laid away
+175 210 I
+196 210 was
+220 130 saving
+220 210 them
+175 210 un
+220 210 til
+233 210 my
+220 130 wed
+196 130 ing day
+165 210 an
+175 210 my
+196 130 long tail coat
+165 210 that
+175 210 I
+196 130 love so well
+165 210 I
+175 210 will
+196 210 wear up
+233 210 in the
+220 210 chariot
+196 210 in the
+175 90 morn
+p 200
+175 210 And
+196 210 my
+220 130 long white
+220 210 robe
+196 210 that
+175 210 I
+196 210 had
+220 130 bought last June
+175 210 I
+196 210 am
+220 130 gonna
+220 210 change
+196 210 it
+220 210 cause
+233 210 it
+220 130 fits
+196 130 too soon
+165 210 And
+175 210 the
+196 130 old grey horse
+165 210 that
+175 210 I
+196 130 used to drive
+165 210 I
+175 210 will
+196 210 hitch him
+233 210 to the
+220 210 chariot
+196 210 in the
+175 50 morn
+p 800
+131 90 Oh
+p 200
+175 130 dem
+220 130 gold
+196 130 en
+175 210 slip
+131 130 pers
+p 200
+147 90 Oh
+p 200
+196 130 dem
+233 130 gold
+196 130 en
+147 210 slip
+147 130 pers
+p 200
+165 130 golden
+165 210 slip
+165 130 pers
+175 210 I'm
+196 130 gonna wear
+p 200
+165 210 Be
+175 130 cause
+165 130 they
+175 130 look
+196 210 so
+220 210 nee
+220 70 eat
+p 400
+131 90 Oh
+p 200
+175 130 dem
+220 130 gold
+196 130 en
+175 210 slip
+131 130 pers
+p 200
+147 90 Oh
+p 200
+196 130 dem
+233 130 gold
+196 130 en
+147 210 slip
+147 130 pers
+p 200
+165 130 golden
+165 210 slip
+165 130 pers
+175 210 I'm
+196 130 gonna
+233 130 wear
+p 200
+233 210 to
+220 130 walk
+233 130 the
+220 130 gold
+196 130 en
+175 90 street
+p 1200
+175 210 Oh
+196 210 my
+220 130 old
+220 210 banjo
+196 210 hangs
+175 210 up
+196 210 on
+220 130 the wall
+175 210 Cause
+196 210 it
+220 130 ain't
+220 210 been
+175 210 tuned
+233 210 ever
+220 130 since
+196 130 last fall
+165 210 But
+175 210 the
+196 130 folks say we'll
+165 210 have
+175 210 a
+196 130 real good time
+165 210 when
+175 210 we
+196 210 ride up
+233 210 in the
+220 210 chariot
+196 210 in the
+175 90 morn
+p 200
+175 210 There's
+196 210 my
+220 130 brother
+220 210 Ben
+196 210 and
+175 210 there's
+196 210 my
+220 130 sister Luce
+175 210 they
+196 210 will
+220 130 get
+220 210 the
+196 210 news
+220 210 to
+233 210 uncle
+196 130 Bacco juice
+165 210 What
+175 210 a
+196 130 great camp meet
+165 210 ing
+175 210 we'll
+196 130 have that day
+165 210 when
+175 210 we
+196 210 ride up
+233 210 in the
+220 210 chariot
+196 210 in the
+175 50 morn
+p 800
+131 90 Oh
+p 200
+175 130 dem
+220 130 gold
+196 130 en
+175 210 slip
+131 130 pers
+p 200
+147 90 Oh
+p 200
+196 130 dem
+233 130 gold
+196 130 en
+147 210 slip
+147 130 pers
+p 200
+165 130 golden
+165 210 slip
+165 130 pers
+175 210 I'm
+196 130 gonna wear
+p 200
+165 210 Be
+175 130 cause
+165 130 they
+175 130 look
+196 210 so
+220 210 nee
+220 70 eat
+p 400
+131 90 Oh
+p 200
+175 130 dem
+220 130 gold
+196 130 en
+175 210 slip
+131 130 pers
+p 200
+147 90 Oh
+p 200
+196 130 dem
+233 130 gold
+196 130 en
+147 210 slip
+147 130 pers
+p 200
+165 130 golden
+165 210 slip
+165 130 pers
+175 210 I'm
+196 130 gonna
+233 130 wear
+p 200
+233 210 to
+220 130 walk
+233 130 the
+220 130 gold
+196 130 en
+175 90 street
+#Muito tempo atrás
+156 90 Tell
+156 130 me
+175 130 the
+196 90 tales
+196 130 that
+208 130 to
+233 90 me
+262 130 were
+233 130 so
+196 70 dear
+233 90 long
+208 130 long
+196 130 a
+175 70 go
+p 200
+208 90 long
+196 130 long
+175 130 a
+156 70 go
+156 90 Sing
+156 130 me
+175 130 the
+196 90 songs
+196 130 I
+208 130 de
+233 90 lie
+262 90 tehd
+233 130 to
+196 70 hear
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+p 200
+196 130 long
+p 400
+175 210 a
+156 70 gooooooh
+p 1200
+233 90 Now
+208 90 you
+196 90 have
+175 90 come
+131 130 all my
+208 90 grief
+196 130 is
+175 130 ree
+156 70 moved
+p 200
+233 70 Let
+208 130 me
+196 130 for
+175 90 get
+131 130 that so
+208 90 long
+196 130 you
+175 130 have
+156 130 roved
+p 600
+156 90 Let
+156 130 me
+175 130 be
+196 90 leave
+196 130 that
+208 130 you
+233 90 love
+262 130 as
+233 130 you
+196 70 loved
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+196 130 long
+p 200
+175 210 a
+156 70 gooooooh
+p 1200
+156 90 Do
+156 130 you
+175 130 re
+196 90 mem
+196 130 ber
+208 130 the
+233 90 path
+262 130 where
+233 130 we
+196 70 met
+233 90 long
+208 130 long
+196 130 a
+175 70 go
+p 200
+208 90 long
+196 130 long
+175 130 a
+156 70 go
+156 90 Ah
+156 130 yes
+175 130 you
+196 90 told
+196 130 me
+208 130 you
+233 90 nair
+262 90 would
+233 130 for
+196 70 get
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+p 200
+196 130 long
+p 400
+175 210 a
+156 70 gooooooh
+p 1200
+233 90 Then
+208 90 to
+196 90 all
+175 90 uth
+131 130 ers my
+208 90 smile
+196 130 you
+175 130 pre
+156 70 furred
+p 200
+233 70 Love
+208 130 when
+196 130 you
+175 90 spoke
+131 130 gave a
+208 90 charm
+196 130 to
+175 130 each
+156 130 word
+p 600
+156 90 Still
+156 130 the
+175 130 heart
+196 90 treh
+196 130 sures
+208 130 the
+233 90 prais
+262 130 s
+233 130 I
+196 70 heard
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+196 130 long
+p 200
+175 210 a
+156 70 gooooooh
+p 1200
+156 90 Though
+156 130 by
+175 130 your
+196 90 kind
+196 130 ness
+208 130 my
+233 90 fond
+262 130 hopes
+233 130 were
+196 70 raised
+233 90 long
+208 130 long
+196 130 a
+175 70 go
+p 200
+208 90 long
+196 130 long
+175 130 a
+156 70 go
+156 90 You
+156 130 by
+175 130 more
+196 90 el
+196 130 o
+208 130 quent
+233 90 lips
+262 90 have
+233 130 been
+196 70 praised
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+p 200
+196 130 long
+p 400
+175 210 a
+156 70 gooooooh
+p 1200
+233 90 But
+208 90 by
+196 90 your
+175 90 ab
+131 130 since your
+208 90 truth
+196 130 has
+175 130 been
+156 70 tried
+p 200
+233 70 Still
+208 130 to
+196 130 your
+175 90 ak
+131 130 since I
+208 90 lis
+196 130 ehn
+175 130 with
+156 130 pride
+p 600
+156 90 Blest
+156 130 as
+175 130 I
+196 90 was
+196 130 when
+208 130 I
+233 90 sat
+262 130 by
+233 130 your
+196 70 side
+233 90 long
+208 130 long
+196 130 a
+175 90 go
+196 130 long
+p 200
+175 210 a
+156 70 gooooooh
+#O verde da Irlanda
+147 220 O
+165 220 oh
+185 140 Paddy dear and did
+220 140 you hear
+185 140 the news
+165 140 that's going
+165 100 round
+p 200
+220 140 The
+247 140 Sham
+196 140 rock
+294 140 is
+247 140 forbid
+220 140 by
+185 140 law
+147 140 to
+165 140 grow
+147 140 on Irish
+147 100 ground
+147 140 And
+165 140 saint
+185 140 Patrick's Day no more
+220 140 we'll keep
+185 140 his cul
+165 140 her can't be
+165 100 seen
+p 200
+220 140 For
+247 140 there's
+196 140 a
+294 140 blood
+247 140 ee law
+220 140 a
+185 140 ginst
+147 140 the
+165 140 wear
+147 140 ing of the
+147 100 green
+294 140 I
+262 140 had
+247 140 met with
+220 140 nap
+185 140 per
+220 140 Tandy
+147 140 and
+165 140 he
+185 140 took
+165 140 me
+185 140 by
+196 140 the
+220 100 hand
+294 140 And
+277 140 he
+247 140 said How's
+220 140 poor
+185 140 old
+220 140 Ireland
+147 140 and
+185 140 how
+165 140 ehv
+147 140 her
+139 140 does
+123 140 she
+110 100 stand
+147 140 She's
+165 140 the
+185 140 most distressful cun
+220 140 tree now
+185 140 that ehv
+165 140 her you have
+165 100 seen
+p 200
+220 140 They're
+247 140 jail
+196 140 ing
+294 140 men
+247 140 and wim
+220 140 en
+185 140 there
+147 140 for
+165 140 wear
+147 140 ehn of the
+147 100 green
+#Minha querida
+131 150 Now once
+175 150 I
+196 150 was
+220 150 happy
+233 150 but
+220 150 now
+196 150 I'm
+147 150 for
+196 110 lorn
+p 400
+131 150 Like
+165 150 an
+175 150 old
+196 150 coat
+220 150 that
+196 150 is
+196 150 tat
+175 150 herd
+147 150 and
+131 110 torn
+131 150 and left
+175 150 in
+196 150 this
+220 150 wide world
+233 150 to
+220 150 fret
+196 150 and
+147 150 to
+196 110 mourn
+175 150 Be
+165 150 trayed by a maid
+220 150 in
+196 150 her
+175 110 teeeeens
+p 400
+147 150 Now this
+175 150 girl
+220 150 that
+175 150 I
+165 150 loved
+175 150 she
+165 150 was
+147 150 hand
+220 30 some
+p 200
+147 150 and I
+175 150 tried
+196 150 all
+175 150 I
+165 150 knew
+175 150 her
+165 150 to
+147 110 pleeeese
+p 200
+147 150 But I
+175 150 nehv
+196 150 her
+175 150 could
+165 150 please
+175 150 her
+165 230 one
+147 150 quar
+220 150 tehr so
+220 110 well
+220 230 as the
+220 150 man on the
+196 150 fly
+175 150 ing
+196 150 tra
+220 110 peeeeeeeeeeze
+p 600
+262 110 Oh
+131 150 he
+131 150 floats
+175 150 through
+196 150 the
+220 150 air with
+233 150 the
+220 150 great
+196 150 est
+147 150 of
+196 110 ease
+131 150 the dare
+165 150 ing
+175 150 young
+196 150 man
+220 150 on
+196 150 the fly
+175 150 ing
+147 150 trap
+131 110 eze
+131 150 His
+131 150 move
+175 150 ments
+196 150 are
+220 150 graceful
+233 150 all
+220 150 girls
+196 150 he
+147 150 does
+196 110 please
+175 230 and my
+165 150 love
+156 150 he
+165 150 has
+220 150 purloined
+196 230 a
+175 110 waaaaaay
+p 1200
+131 150 One night
+175 150 I
+196 150 as
+220 150 yooshu
+233 150 hul
+220 150 went
+196 150 to
+147 150 her
+196 110 home
+p 400
+131 150 Found
+165 150 there
+175 150 her
+196 150 muth
+220 150 her
+196 150 and
+196 150 fawth
+175 150 her
+147 150 a
+131 110 lone
+131 150 I asked
+175 150 for
+196 150 my
+220 150 dear love
+233 150 and
+220 150 soon
+196 150 twas
+147 150 made
+196 110 known
+175 150 oh
+165 150 horror she just
+220 150 ran
+196 150 a
+175 110 waaaaay
+p 400
+147 150 Packed her
+175 150 bags
+220 150 and
+175 150 e
+165 150 loped
+175 150 af
+165 150 tihr
+147 150 mid
+220 30 night
+p 200
+147 150 and with
+175 150 him
+196 150 with
+175 150 the
+165 150 great
+175 150 est
+165 150 of
+147 110 eeeeease
+p 200
+147 150 Up from
+175 150 two
+196 150 stor
+175 150 ees
+165 150 high
+175 150 he
+165 230 had
+147 150 low
+220 150 herd her
+220 110 down
+220 230 to the
+220 150 ground on his
+196 150 fly
+175 150 ing
+196 150 tra
+220 110 peeeeeeeeeeze
+p 600
+262 110 Oh
+131 150 he
+131 150 floats
+175 150 through
+196 150 the
+220 150 air with
+233 150 the
+220 150 great
+196 150 est
+147 150 of
+196 110 ease
+131 150 the dare
+165 150 ing
+175 150 young
+196 150 man
+220 150 on
+196 150 the fly
+175 150 ing
+147 150 trap
+131 110 eze
+131 150 His
+131 150 move
+175 150 ments
+196 150 are
+220 150 graceful
+233 150 all
+220 150 girls
+196 150 he
+147 150 does
+196 110 please
+175 230 and my
+165 150 love
+156 150 he
+165 150 has
+220 150 purloined
+196 230 a
+175 110 waaaaaay
+p 1200
+131 150 Some months
+175 150 af
+196 150 tihr
+220 150 that I
+233 150 went
+220 150 in
+196 150 to
+147 150 a
+196 110 hall
+p 400
+131 150 To
+165 150 my
+175 150 sur
+196 150 prise
+220 150 I
+196 150 found
+196 150 there
+175 150 on
+147 150 the
+131 110 wall
+131 150 A bill
+175 150 in
+196 150 red
+220 150 letters
+233 150 which
+220 150 did
+196 150 my
+147 150 heart
+196 110 gall
+175 150 that
+165 150 she was appear
+220 150 ing
+196 150 with
+175 110 him
+p 400
+147 150 He taught
+175 150 her
+220 150 gym nast
+175 150 tiks
+165 150 and
+175 150 dressed
+165 150 her
+147 150 in
+220 30 tights
+p 200
+147 150 she would
+175 150 help
+196 150 him
+175 150 to
+165 150 live
+175 150 at
+165 150 his
+147 110 eeeeease
+p 200
+147 150 He had
+175 150 made
+196 150 her
+175 150 ah
+165 150 sume
+175 150 a
+165 230 more
+147 150 mas
+220 150 cuhl lin
+220 110 name
+220 230 and by
+220 150 now she went
+196 150 on
+175 150 the
+196 150 tra
+220 110 peeeeeeeeeeze
+p 300
+262 110 Oh
+131 150 she
+131 150 floats
+175 150 through
+196 150 the
+220 150 air with
+233 150 the
+220 150 great
+196 150 est
+147 150 of
+196 110 ease
+131 150 You'd think
+165 150 her
+175 150 a
+196 150 man
+220 150 on
+196 150 the fly
+175 150 ing
+147 150 trap
+131 110 eze
+131 150 She
+131 150 does
+175 150 all
+196 150 his
+220 150 hard work
+233 150 while
+220 150 he
+196 150 takes
+147 150 his
+196 110 ease
+175 230 that is
+165 150 what
+156 150 has
+165 150 be
+220 150 come of
+196 230 my
+175 110 love
+#Na terra das rosas
+196 140 In
+165 220 the
+196 140 re
+165 140 jun
+196 140 where
+165 220 the
+196 140 rose
+185 140 es
+175 140 al
+123 220 ways
+147 40 bloooooom
+p 400
+220 140 Breathe
+196 220 ing
+220 140 out
+196 140 up
+220 140 on
+196 220 the
+220 140 air
+247 140 their
+262 140 sweet
+165 220 per
+196 100 fume
+p 400
+196 140 Lives
+165 220 a
+196 140 dusk
+165 140 ee
+196 140 maid
+165 220 I
+196 140 long
+220 140 to
+247 140 call
+196 220 my
+147 40 own
+p 400
+247 140 For
+220 220 I
+247 140 know
+220 140 my
+247 140 love
+220 220 for
+247 140 her
+220 140 will
+196 140 nehv
+147 220 her
+196 100 diiiie
+p 800
+196 140 When
+165 220 the
+196 140 sun
+165 140 is
+196 140 sink
+165 220 ing
+196 140 in
+185 140 that
+175 140 gold
+123 220 en
+147 100 west
+p 400
+220 140 Liht
+196 220 uhl
+220 140 rob
+196 140 in
+220 140 red
+196 220 breast
+220 140 gone
+247 140 to
+262 140 seek
+165 220 their
+196 100 nest
+p 400
+196 140 Then
+165 220 I
+196 140 sneak
+165 140 down
+196 140 to
+165 220 that
+196 140 place
+220 140 I
+247 140 love
+196 220 the
+147 100 best
+p 400
+247 140 Ehv
+220 220 ree
+247 140 eve
+220 140 ning
+247 140 there
+220 220 uh
+247 140 lone
+220 140 I
+196 80 siiiii
+p 800
+196 100 I
+220 100 duh
+p 200
+196 140 sweet
+196 220 as
+220 140 ap
+233 140 pul
+247 220 si
+220 250 hi
+196 220 hi
+175 80 der
+p 800
+220 100 Sweet
+247 100 her
+p 200
+247 140 than
+294 140 all
+247 140 I
+196 80 noooooh
+p 600
+220 100 Come
+196 100 out
+p 200
+208 220 in the
+220 140 sil
+165 140 vihry
+165 100 moon
+147 100 liiit
+p 500
+147 140 of
+139 140 love
+147 140 we'll
+165 100 whis
+147 100 per
+p 200
+147 140 so
+139 140 soft
+147 140 and
+196 80 low
+p 400
+196 100 Seems
+220 100 though
+p 200
+196 140 can't
+220 140 live
+233 140 with
+247 130 how
+220 220 how
+196 140 out
+175 140 yoooooooooo
+p 400
+220 100 lis
+247 100 sen
+p 200
+247 140 oh
+294 140 hun
+247 140 ee
+196 80 doooooooo
+p 400
+220 100 I
+196 100 duh
+p 200
+208 140 I
+220 140 i
+165 140 dul
+165 100 ize
+147 100 yoooooooo
+p 400
+220 140 I
+262 140 love
+220 140 you
+262 140 I
+220 140 duh
+262 100 deed
+294 100 I
+262 80 doooooooo
+p 700
+196 140 When
+165 220 the
+196 140 moon
+165 140 comes
+196 140 steal
+165 220 ing
+196 140 up
+185 140 be
+175 140 hind
+123 220 the
+147 40 hihiihiihll
+p 400
+220 140 ehv
+196 220 ree
+220 140 thing
+196 140 a
+220 140 round
+196 220 me
+220 140 seems
+247 140 so
+262 140 calm
+165 220 and
+196 100 still
+p 400
+196 140 Save
+165 220 a
+196 140 gent
+165 140 ihl
+196 140 call
+165 220 ing
+196 140 of
+220 140 the
+247 40 whip
+196 220 her
+147 40 will
+p 400
+247 140 Then
+220 220 I
+247 140 long
+220 140 to
+247 140 hold
+220 220 her
+247 140 liht
+220 140 ihl
+196 140 hand
+147 220 in
+196 100 miiine
+p 800
+196 140 Through
+165 220 the
+196 140 trees
+165 140 the
+196 140 winds
+165 220 are
+196 140 si
+185 140 ing
+175 140 soft
+123 220 and
+147 100 low
+p 400
+220 140 Seem
+196 220 to
+220 140 come
+196 140 and
+220 140 whis
+196 220 pihr
+220 140 that
+247 140 your
+262 140 love
+165 220 is
+196 100 truuue
+p 800
+196 140 Come
+165 220 and
+196 140 be
+165 140 my
+196 140 own
+165 220 now
+196 140 sweet
+220 140 heart
+247 140 do
+196 220 oh
+147 100 do
+p 400
+247 140 Then
+220 220 my
+247 140 life
+220 140 will
+247 140 seem
+220 220 all
+247 140 most
+220 140 dih
+196 80 viiiine
+p 800
+196 100 I
+220 100 duh
+p 200
+196 140 sweet
+196 220 as
+220 140 ap
+233 140 pul
+247 220 si
+220 250 hi
+196 220 hi
+175 80 der
+p 800
+220 100 Sweet
+247 100 her
+p 200
+247 140 than
+294 140 all
+247 140 I
+196 80 noooooh
+p 600
+220 100 Come
+196 100 out
+p 200
+208 220 in the
+220 140 sil
+165 140 vihry
+165 100 moon
+147 100 liiit
+p 500
+147 140 of
+139 140 love
+147 140 we'll
+165 100 whis
+147 100 per
+p 200
+147 140 so
+139 140 soft
+147 140 and
+196 80 low
+p 400
+196 100 Seems
+220 100 though
+p 200
+196 140 can't
+220 140 live
+233 140 with
+247 130 how
+220 220 how
+196 140 out
+175 140 yoooooooooo
+p 400
+220 100 lis
+247 100 sen
+p 200
+247 140 oh
+294 140 hun
+247 140 ee
+196 80 doooooooo
+p 400
+220 100 I
+196 100 duh
+p 200
+208 140 I
+220 140 i
+165 140 dul
+165 100 ize
+147 100 yoooooooo
+p 400
+220 140 I
+262 140 love
+220 140 you
+262 140 I
+220 140 duh
+262 100 deed
+294 100 I
+262 80 doooooooo
+#Me encontre em Saint Louis
+175 160 Now
+233 160 Lou
+262 160 us
+220 160 came
+233 160 home
+196 160 to
+220 160 the
+147 120 flat
+p 400
+175 160 He
+233 220 ung
+262 220 up
+200 160 his
+233 160 coat
+196 160 and
+220 160 his
+165 120 hat
+p 400
+147 160 He
+131 160 gazed
+147 160 all
+165 160 a
+175 160 round
+196 160 but
+220 160 no
+262 160 wife
+233 160 ee
+196 160 he
+175 160 found so
+196 160 he
+220 160 said
+220 160 map
+208 160 Where Where
+220 160 can
+233 160 Floss
+220 160 hee
+196 160 be
+262 120 ahat
+p 900
+175 160 A
+233 160 note
+262 160 on
+220 160 the
+233 160 tay
+196 160 bul
+220 160 he
+147 120 spied
+p 400
+175 160 He
+233 160 red
+262 160 it
+220 160 just
+233 160 once
+175 160 then
+185 160 he
+196 120 cried
+p 400
+196 160 It ran
+185 160 Lou
+196 160 us
+233 160 dear
+262 160 it's
+262 160 too
+294 160 slow
+233 160 for
+196 160 me
+175 160 here so
+196 160 I
+220 160 think
+208 160 I
+220 160 will
+233 160 go
+220 160 for
+196 160 a
+262 120 riiiiide
+p 600
+123 120 Meet
+131 160 me
+147 120 in
+165 160 Saint
+175 120 Lou
+294 160 us
+233 160 Lou
+175 120 us
+p 100
+196 120 meet
+233 160 me
+220 120 at
+196 160 the
+175 120 fair
+p 200
+117 120 Don't
+131 160 tell
+147 120 me
+156 160 the
+175 160 lights
+294 160 are
+233 160 shine
+175 160 ing
+p 100
+196 120 In
+262 160 ee
+262 120 place
+294 160 but
+262 120 there
+p 200
+262 160 We
+277 160 will
+294 120 dance
+262 160 the
+247 120 hooch
+220 160 ee
+294 160 kooch
+294 120 heeee
+185 160 I
+196 160 will
+262 120 be
+233 120 your
+220 120 too
+196 160 see
+262 160 woo
+175 120 seeee
+147 160 Won't
+131 160 you
+123 120 meet
+131 160 me
+147 120 in
+156 120 Saint
+175 120 Lou
+294 120 us
+233 160 Lou
+175 120 us
+196 120 meet
+233 120 me
+262 120 at
+175 160 the
+233 160 fair
+p 1200
+175 160 The
+233 160 dress
+262 160 ehs
+220 160 that
+233 160 hung
+196 160 in
+220 160 the
+147 120 hall
+p 400
+175 160 Were
+233 220 gone
+262 220 she
+200 160 had
+233 160 take
+196 160 in
+220 160 them
+165 120 all
+p 400
+147 160 She
+131 160 took
+147 160 all
+165 160 his
+175 160 rings
+196 160 and
+220 160 the
+262 160 rest
+233 160 of
+196 160 his
+175 160 things and
+196 160 the
+220 160 pik
+208 160 ture
+220 160 he
+233 160 missed
+220 160 from
+196 160 the
+262 120 wall
+p 900
+262 120 map
+175 160 What What
+233 160 move
+262 160 ing
+220 160 the
+233 160 jan
+196 160 eh
+220 160 tihr
+147 120 sed
+p 400
+147 120 map
+175 160 Your Your
+233 160 rent
+262 160 is
+220 160 paid
+233 160 three
+175 160 months
+185 160 a
+196 120 head
+p 400
+196 120 map
+196 160 What What
+196 160 good
+185 160 is
+196 160 the
+233 160 flat
+262 160 said
+262 160 poor
+294 160 lou
+233 160 us
+233 160 map
+196 160 reed Read
+175 100 that
+175 160 And
+196 160 the
+220 160 jan
+208 160 eh
+220 160 tihr
+233 160 smiled
+220 160 as
+196 160 he
+262 120 red
+p 600
+123 120 Meet
+131 160 me
+147 120 in
+165 160 Saint
+175 120 Lou
+294 160 us
+233 160 Lou
+175 120 us
+p 100
+196 120 meet
+233 160 me
+220 120 at
+196 160 the
+175 120 fair
+p 200
+117 120 Don't
+131 160 tell
+147 120 me
+156 160 the
+175 160 lights
+294 160 are
+233 160 shine
+175 160 ing
+p 100
+196 120 In
+262 160 ee
+262 120 place
+294 160 but
+262 120 there
+p 200
+262 160 We
+277 160 will
+294 120 dance
+262 160 the
+247 120 hooch
+220 160 ee
+294 160 kooch
+294 120 heeee
+185 160 I
+196 160 will
+262 120 be
+233 120 your
+220 120 too
+196 160 see
+262 160 woo
+175 120 seeee
+147 160 Won't
+131 160 you
+123 120 meet
+131 160 me
+147 120 in
+156 120 Saint
+175 120 Lou
+294 120 us
+233 160 Lou
+175 120 us
+196 120 meet
+233 120 me
+262 120 at
+175 160 the
+233 160 fair
+#A ferrovia
+175 115 I
+p 75
+147 225 been
+175 225 work
+147 225 hihnah
+175 155 on
+196 225 the
+220 115 rale
+175 115 road
+p 150
+233 155 all
+p 75
+233 225 the
+175 155 lihve
+p 75
+196 155 long
+220 115 daay
+p 150
+175 115 I've
+p 75
+131 225 been
+175 155 work
+131 225 hihnah
+175 155 on
+196 225 the
+220 115 rail
+175 155 road
+p 75
+175 225 to
+196 155 pass
+p 75
+196 225 the
+196 155 time
+220 155 uh
+196 115 waay
+p 400
+196 155 Don't
+p 75
+196 225 you
+185 155 hear
+196 225 the
+220 155 whis
+196 225 sul
+175 115 blow
+131 115 in
+233 155 rise up
+233 225 so
+175 155 earl
+175 225 ee
+196 155 in
+196 225 the
+220 115 mooorn
+p 150
+147 155 Don't
+p 75
+165 225 you
+175 155 hear
+165 225 the
+175 225 cap
+147 225 tin
+131 115 shout
+p 150
+175 115 ing
+p 100
+220 155 Di
+p 75
+233 225 nuh
+220 155 blow
+196 155 your
+175 115 hoooorn
+p 1000
+131 155 Di
+131 225 nuh
+131 155 won't
+131 225 you
+175 115 blow
+p 100
+147 155 di
+147 225 nuh
+147 155 won't
+147 225 you
+196 115 blow
+p 75
+165 155 Di
+165 225 nuh
+165 155 won't
+165 225 you
+147 225 blow
+p 75
+165 225 your
+175 225 ho
+196 225 ho
+220 115 horn
+p 75
+131 155 Di
+131 225 nuh
+131 155 won't
+131 225 you
+175 115 blow
+p 75
+147 155 Di
+147 225 nuh
+147 155 won't
+147 225 you
+196 115 blow
+p 150
+165 155 Di
+165 225 nuh
+165 155 won't
+165 225 you
+147 155 blow
+p 75
+165 155 your
+p 75
+175 115 hoooorn
+p 400
+220 155 Some
+220 225 ones
+220 155 in
+220 225 the
+175 155 kitch
+175 225 en
+175 155 with
+131 115 Di
+p 100
+175 115 nuh
+p 100
+220 155 Some
+220 225 ones
+220 155 in
+220 225 the
+175 155 kitch
+175 225 en
+175 155 I
+p 75
+196 155 know
+165 155 ho
+p 75
+147 155 wo
+131 155 ho
+220 155 Some
+220 225 ones
+220 155 in
+220 225 the
+175 225 kitch
+175 225 en
+175 155 with
+p 75
+233 115 Di
+p 100
+294 115 nuh
+p 100
+262 155 strum
+262 225 in
+262 155 on
+262 225 the
+233 155 old
+p 75
+196 155 ban
+p 75
+175 115 jooooooh
+p 150
+220 115 feeee
+p 75
+175 115 feeee
+p 75
+131 225 fiddle ee
+131 155 i
+p 75
+175 115 ho
+p 75
+220 155 Fee
+p 75
+220 155 Fee
+p 75
+175 225 fiddle ee
+175 155 i
+p 75
+196 155 ho
+p 75
+165 155 ho
+p 75
+147 155 ho
+p 75
+131 155 ho
+p 75
+220 115 Feeeee
+p 75
+175 115 feeee
+p 75
+233 225 fiddle ee
+233 155 i
+p 75
+294 115 ho
+p 75
+262 155 Struh
+262 225 mihn
+262 155 on
+262 225 the
+233 155 old
+p 75
+196 155 ban
+175 115 joooooooo
+#Onde achou esse chapéu?
+165 130 Now
+117 130 how I
+147 130 came
+175 130 to
+233 130 get this hat 'tis vare
+175 130 ee
+156 130 strange
+147 130 and fun
+131 90 ee
+131 130 Grandfather
+156 130 died
+196 130 and
+262 130 left to me
+233 130 his
+220 130 prop
+175 130 her
+196 130 tee
+220 130 and
+196 130 mun
+175 90 ee
+233 130 And
+294 130 when
+233 130 the
+262 130 will
+233 130 was
+196 130 red
+147 130 they
+156 130 told
+175 130 me
+196 130 straight
+233 130 and
+131 90 flat
+147 130 if
+117 130 I would
+147 130 have
+175 130 his
+233 130 money I
+175 130 must
+147 130 all
+175 130 ways
+156 130 wear
+131 130 his
+117 90 hat
+p 1200
+117 90 map
+117 90 Where Where
+147 90 did
+175 90 you
+233 90 get that hat where did
+175 90 you
+147 90 get
+117 90 that
+131 70 tile
+131 130 Isn't
+165 130 it
+196 130 a
+262 130 nobby one
+233 130 and
+220 130 just
+175 130 the
+196 130 prop
+220 130 her
+175 70 style
+175 70 map
+294 110 I I
+233 110 should
+262 110 like
+220 110 to
+233 90 have
+175 90 one
+196 130 just
+233 130 the
+175 130 same
+147 130 as
+131 90 that
+p 400
+147 130 Where
+117 130 air I
+147 130 go
+175 130 they
+196 130 shout
+196 130 map Hell
+175 130 oh Hello
+156 130 where
+147 130 did
+175 130 you
+156 130 get
+131 130 that
+117 90 hat
+165 130 If
+117 130 I go
+147 130 to
+175 130 the
+233 130 op'ra house uh
+175 130 mid
+156 130 the op
+147 130 ruh see
+131 90 sun
+131 130 There's someone
+156 130 sure
+196 130 to
+262 130 shout at me
+233 130 with
+220 130 out
+175 130 the
+196 130 slight
+220 130 ust
+196 130 ree
+175 90 sun
+233 130 If
+294 130 I
+233 130 go
+262 130 to
+233 130 chow
+196 130 der
+147 130 club
+156 130 to
+175 130 have
+196 130 a
+233 130 jolly
+131 90 spree
+147 130 there's
+117 130 someone
+147 130 in
+175 130 the
+233 130 party who
+175 130 is
+147 130 sure
+175 130 to
+156 130 shout
+131 130 at
+117 90 me
+p 1200
+117 90 map
+117 90 Where Where
+147 90 did
+175 90 you
+233 90 get that hat where did
+175 90 you
+147 90 get
+117 90 that
+131 70 tile
+131 130 Isn't
+165 130 it
+196 130 a
+262 130 nobby one
+233 130 and
+220 130 just
+175 130 the
+196 130 prop
+220 130 her
+175 70 style
+175 70 map
+294 110 I I
+233 110 should
+262 110 like
+220 110 to
+233 90 have
+175 90 one
+196 130 just
+233 130 the
+175 130 same
+147 130 as
+131 90 that
+p 400
+147 130 Where
+117 130 air I
+147 130 go
+175 130 they
+196 130 shout
+196 130 map Hell
+175 130 oh Hello
+156 130 where
+147 130 did
+175 130 you
+156 130 get
+131 130 that
+117 90 hat
+#Pelo rio e pelo bosque
+247 150 When
+262 150 I
+247 150 was
+220 150 young
+196 150 I
+165 150 used to
+262 150 wait
+p 400
+147 150 on
+196 150 pappy and hand
+175 150 him
+196 150 his
+220 150 plate
+p 400
+247 230 and
+262 150 pass
+247 150 the
+220 150 bottle
+196 150 when
+165 150 he got
+262 150 dry
+p 400
+165 230 and
+147 150 brush
+175 230 a
+220 150 way
+262 230 the
+247 150 blue
+196 150 tail
+196 110 fly
+p 1000
+147 170 Jimmy
+196 170 crack
+196 150 corn
+196 250 hand
+220 250 I
+220 150 don't
+220 130 care
+p 400
+147 170 Jimmy
+220 170 crack
+220 150 corn
+220 250 hand
+196 170 I
+247 150 don't
+247 130 care
+p 400
+196 170 Jimmy
+247 170 crack
+247 150 corn
+247 250 hand
+262 170 I
+329 150 don't care
+329 250 my
+294 170 pappy's
+262 170 gone
+175 170 a
+196 110 way
+p 1200
+247 150 And
+262 150 when
+247 150 he'd
+220 150 ride
+196 150 in
+165 150 the after
+262 150 noon
+p 400
+147 150 I'd
+196 150 follow after with
+175 150 a
+196 150 hickory
+220 150 broom
+p 400
+247 230 The
+262 150 poe
+247 150 nee
+220 150 beeee
+196 150 ing
+165 150 like to
+262 150 shy
+p 400
+165 230 when
+147 150 bitt
+175 230 ten
+220 150 by
+262 230 the
+247 150 blue
+196 150 tail
+196 110 fly
+p 1000
+147 170 Jimmy
+196 170 crack
+196 150 corn
+196 250 hand
+220 250 I
+220 150 don't
+220 130 care
+p 400
+147 170 Jimmy
+220 170 crack
+220 150 corn
+220 250 hand
+196 170 I
+247 150 don't
+247 130 care
+p 400
+196 170 Jimmy
+247 170 crack
+247 150 corn
+247 250 hand
+262 170 I
+329 150 don't care
+329 250 my
+294 170 pappy's
+262 170 gone
+175 170 a
+196 110 way
+p 1200
+247 150 One
+262 150 day
+247 150 he'd
+220 150 ride
+196 150 a
+165 150 round the
+262 150 farm
+p 400
+147 150 The
+196 150 flies so numerous
+175 150 they
+196 150 did
+220 150 swarm
+p 400
+247 230 One
+262 150 chanced
+247 150 to
+220 150 bite
+196 150 him
+165 150 on the
+262 150 thigh
+p 400
+165 230 The
+147 150 dev
+175 230 il
+220 150 take
+262 230 the
+247 150 blue
+196 150 tail
+196 110 fly
+p 1000
+147 170 Jimmy
+196 170 crack
+196 150 corn
+196 250 hand
+220 250 I
+220 150 don't
+220 130 care
+p 400
+147 170 Jimmy
+220 170 crack
+220 150 corn
+220 250 hand
+196 170 I
+247 150 don't
+247 130 care
+p 400
+196 170 Jimmy
+247 170 crack
+247 150 corn
+247 250 hand
+262 170 I
+329 150 don't care
+329 250 my
+294 170 pappy's
+262 170 gone
+175 170 a
+196 110 way
+p 1200
+247 150 The
+262 150 pony
+247 150 run
+220 150 he
+196 150 jump
+165 150 he
+262 150 pitch
+p 400
+147 150 He
+196 150 threw my pappy
+175 150 in
+196 150 the
+220 150 ditch
+p 400
+247 230 He's
+262 150 gone
+247 150 and
+220 150 the
+196 150 jury
+165 150 wondered
+262 150 why
+p 400
+165 230 The
+147 150 ver
+175 230 dict
+220 150 was
+262 230 the
+247 150 blue
+196 150 tail
+196 110 fly
+p 1000
+147 170 Jimmy
+196 170 crack
+196 150 corn
+196 250 hand
+220 250 I
+220 150 don't
+220 130 care
+p 400
+147 170 Jimmy
+220 170 crack
+220 150 corn
+220 250 hand
+196 170 I
+247 150 don't
+247 130 care
+p 400
+196 170 Jimmy
+247 170 crack
+247 150 corn
+247 250 hand
+262 170 I
+329 150 don't care
+329 250 my
+294 170 pappy's
+262 170 gone
+175 170 a
+196 110 way
+p 1200
+247 150 They
+262 150 laid
+247 150 him
+220 150 under
+196 150 a
+165 150 simmon
+262 150 tree
+p 400
+147 150 His
+196 150 epitaph is
+175 150 there
+196 150 to
+220 150 see
+p 400
+247 230 Beneath
+262 150 this
+247 150 stone
+220 150 I'm
+196 150 forced
+165 150 to
+262 150 lie
+p 400
+165 230 a
+147 150 vict
+175 230 im
+220 150 of
+262 230 the
+247 150 blue
+196 150 tail
+196 110 fly
+p 1000
+147 170 Jimmy
+196 170 crack
+196 150 corn
+196 250 hand
+220 250 I
+220 150 don't
+220 130 care
+p 400
+147 170 Jimmy
+220 170 crack
+220 150 corn
+220 250 hand
+196 170 I
+247 150 don't
+247 130 care
+p 400
+196 170 Jimmy
+247 170 crack
+247 150 corn
+247 250 hand
+262 170 I
+329 150 don't care
+329 250 my
+294 170 pappy's
+262 170 gone
+175 170 a
+196 110 way
+#Lá lá lá
+262 150 lah lah lah
+247 100 lah
+220 180 lah
+196 100 lah
+165 180 lah
+131 100 lah
+165 100 lah lah
+175 100 lah
+165 100 lah
+165 80 lah
+147 180 lah
+131 60 lah
+p 600
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 to
+262 180 grandfathers
+247 180 house
+220 180 we
+196 100 go
+p 400
+196 180 The
+175 180 horse knows the
+175 100 way
+175 180 to
+165 180 care ree the
+165 100 slay
+165 260 Thru the
+147 100 white
+147 180 and
+147 100 drift
+165 180 ing
+147 100 snow
+p 600
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 oh
+262 100 how
+262 180 the
+247 100 wind
+220 180 does
+196 180 blow
+p 400
+196 180 It
+196 100 stings
+262 180 the
+247 100 toes
+220 180 and
+196 100 bites
+165 180 thuh
+131 100 nose
+147 180 as
+165 180 oh ver
+175 180 the
+165 100 ground
+147 180 we
+131 60 go
+p 1200
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 to
+262 180 have a
+247 100 first
+220 180 rate
+196 100 play
+p 400
+196 180 Oh
+175 180 hear the bells
+175 100 ring
+165 180 ting a ling
+165 100 ling
+165 260 Hur
+147 100 rah for
+147 180 Thanks
+147 100 give
+165 180 ing
+147 100 day
+p 600
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 trot
+262 100 fast
+262 180 my
+247 100 dap
+220 180 pil
+196 180 gray
+p 400
+196 180 Spring
+196 100 oh ver
+262 180 the
+247 100 ground
+220 180 like a
+196 100 hunt
+165 180 ing
+131 100 hound
+147 180 for
+165 180 this is
+175 180 Thanks
+165 100 give
+147 180 ing
+131 60 day
+p 1200
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 and
+262 180 straight thru the
+247 100 barn
+220 180 yard
+196 100 gate
+p 400
+196 180 We
+175 180 seem to
+175 100 go
+175 180 ex
+165 180 treme lee
+165 100 slow
+165 260 It
+147 100 is
+147 180 so
+147 100 hard
+165 180 to
+147 100 wait
+p 600
+196 180 oh ver the riv
+165 180 er
+175 180 and
+196 100 through
+196 180 the
+196 100 woods
+196 180 now
+262 100 grandmuth
+262 180 ers
+247 100 cap
+220 180 I
+196 180 spy
+p 400
+196 180 Hur
+196 100 rah for
+262 180 the
+247 100 fun
+220 180 Is the
+196 100 put
+165 180 ding
+131 100 done
+147 180 Hur
+165 180 rah for
+175 180 the
+165 100 pump
+147 180 kin
+131 90 pieieieie
+p 500
+196 180 lah
+196 100 lah
+196 180 lah
+220 100 lah
+247 180 lah
+262 60 lah

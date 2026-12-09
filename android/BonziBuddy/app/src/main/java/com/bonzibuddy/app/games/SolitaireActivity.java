@@ -188,7 +188,20 @@ public class SolitaireActivity extends GameActivity {
 
         void forget() {
             int t = theme();
+            android.graphics.Bitmap found = null;
+            try (java.io.InputStream in = getAssets().open("jogos/mesa" + (t + 1) + ".jpg")) {
+                found = android.graphics.BitmapFactory.decodeStream(in);
+            } catch (java.io.IOException e) {
+                android.util.Log.w("Bonzi", "mesa", e);
+            }
+            android.graphics.Bitmap table = found;
             planks = Art.of((c, w, h) -> {
+                if (table != null) { // cobre a mesa toda, a partir da folhagem da esquerda
+                    float k = Math.max(w / (float) table.getWidth(), h / (float) table.getHeight());
+                    c.drawBitmap(table, null, new RectF(0, 0, table.getWidth() * k, table.getHeight() * k),
+                            new Paint(Paint.FILTER_BITMAP_FLAG));
+                    return;
+                }
                 float ph = Ui.dp(64);
                 Art.Painter p = t == 2 ? Art.stone(0xFF7C7768) : Art.wood(t == 1 ? 0xFF6E4A24 : 0xFF9A9084);
                 for (float y = 0; y < h; y += ph) {

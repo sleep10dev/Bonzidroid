@@ -44,10 +44,14 @@ final class BonziEars implements RecognitionListener {
         recognizer.setRecognitionListener(this);
         busy = true;
         clock.postDelayed(giveUp, 15000); // alguns reconhecedores nunca respondem
-        recognizer.startListening(new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+        recognizer.startListening(request());
+    }
+
+    private Intent request() {
+        return new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                 .putExtra(RecognizerIntent.EXTRA_LANGUAGE, "pt-BR")
-                .putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, !isOnline()));
+                .putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, !isOnline());
     }
 
     /** Sem internet, pede o reconhecimento baixado no aparelho; com internet, o melhor disponível. */
@@ -90,6 +94,7 @@ final class BonziEars implements RecognitionListener {
         clock.removeCallbacks(giveUp);
         if (onDevice && error >= 12) { // 12 e 13: português não disponível no reconhecedor do aparelho
             refuseOnDevice = true;
+            if (Build.VERSION.SDK_INT >= 33 && recognizer != null) recognizer.triggerModelDownload(request());
             listen();
             return;
         }

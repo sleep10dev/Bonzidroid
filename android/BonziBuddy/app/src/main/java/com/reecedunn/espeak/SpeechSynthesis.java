@@ -24,12 +24,17 @@ public final class SpeechSynthesis {
 
     /** PCM 16 bits mono; vazio se a voz não existir. */
     public byte[] speak(String text, String voice, int wordsPerMinute, int pitch) {
+        return speak(text, voice, wordsPerMinute, pitch, 45);
+    }
+
+    /** range 0 = tom fixo, para cantar. */
+    public byte[] speak(String text, String voice, int wordsPerMinute, int pitch, int range) {
         pcm.reset();
         if (!nativeSetVoiceByName(voice)) return new byte[0];
         nativeSetParameter(RATE, wordsPerMinute);
         nativeSetParameter(VOLUME, 100);
         nativeSetParameter(PITCH, pitch);
-        nativeSetParameter(RANGE, 45);
+        nativeSetParameter(RANGE, range);
         nativeSynthesize(text, false);
         return pcm.toByteArray();
     }

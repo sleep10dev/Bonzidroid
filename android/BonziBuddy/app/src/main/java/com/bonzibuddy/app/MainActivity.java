@@ -59,6 +59,7 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
 
     private static final int REQ_MIC = 1;
     private BonziEars ears;
+    private boolean checkingUpdate;
     private Skin skin;
     private TextView speechBubble;
     private BonziSprite bonziImage;
@@ -238,10 +239,11 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
         panelHost.addView(scroll, new FrameLayout.LayoutParams(MATCH, MATCH));
         if (which == PANEL_INTERACT) {
             grid(box, new String[]{"Cantar", "Contar piada", "Curiosidade", "Contar história",
-                            "Sorte", "Dançar", "Conversar", "E-mail", "Sobre"},
-                    new Runnable[]{this::sing, () -> say(pick(Persona.jokes(this))),
+                            "Sorte", "Dançar", "Conversar", "E-mail", "Speedup", "Atualizar", "Sobre"},
+                    new Runnable[]{this::sing, this::tellJoke,
                             () -> say(pick(Phrases.FACTS), "Explain2", "Explain"), this::tellStory,
-                            this::tellFortune, this::doDance, this::talk, () -> openGame(MailActivity.class), this::showAbout});
+                            this::tellFortune, this::doDance, this::talk, () -> openGame(MailActivity.class),
+                            () -> openGame(SpeedupActivity.class), this::checkUpdate, this::showAbout});
         } else if (which == PANEL_GAMES) {
             TextView t = Ui.text(this, "Vamos jogar! Qual vai ser?", 14, skin.label, Typeface.BOLD);
             t.setPadding(dp(8), dp(6), dp(8), dp(6));
@@ -324,6 +326,43 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
     }
 
     private void openOptions() { startActivity(new Intent(this, OptionsActivity.class)); }
+
+    private void checkUpdate() {
+        if (checkingUpdate) return;
+        checkingUpdate = true;
+        say("Deixa eu ver se tem versão nova...");
+        new Thread(() -> {
+            Updates found = null;
+            String mine = "0";
+            boolean ok = false;
+            try {
+                mine = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+                found = Updates.latest();
+                ok = true;
+            } catch (Exception e) {
+                android.util.Log.w("Bonzi", "atualização", e);
+            }
+            Updates u = found;
+            String current = mine;
+            boolean answered = ok;
+            runOnUiThread(() -> {
+                checkingUpdate = false;
+                if (isFinishing() || isDestroyed()) return;
+                if (!answered) say("Não consegui olhar agora. Confira a Internet e tente de novo.");
+                else if (u == null || Updates.compare(u.version, current) <= 0) say("Você já tem a versão mais nova!");
+                else {
+                    say("Tem versão nova!");
+                    Ui.confirm(this, "Versão " + u.version, "Você tem a " + current + ". Abrir a página para baixar?", () -> {
+                        try {
+                            startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(u.page)));
+                        } catch (android.content.ActivityNotFoundException e) {
+                            openBrowser(u.page);
+                        }
+                    });
+                }
+            });
+        }).start();
+    }
 
     private void openGame(Class<?> game) { startActivity(new Intent(this, game)); }
 
@@ -418,7 +457,7 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
 
     private void answer(String text) {
         switch (Chat.intent(text)) {
-            case JOKE: say(pick(Persona.jokes(this))); break;
+            case JOKE: tellJoke(); break;
             case FACT: say(pick(Phrases.FACTS), "Explain2", "Explain"); break;
             case SONG: sing(); break;
             case STORY: tellStory(); break;
@@ -436,10 +475,12 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
             case SOLITAIRE: openGame(SolitaireActivity.class); break;
             case JIGSAW: openGame(JigsawActivity.class); break;
             case BROWSER: openBrowser(null); break;
+            case SPEEDUP: openGame(SpeedupActivity.class); break;
+            case UPDATE: checkUpdate(); break;
             case MAIL: openGame(MailActivity.class); break;
             case OPTIONS: openOptions(); break;
             default:
-                repeat("Você disse: " + text + ". Interessante! Quer uma piada, curiosidade, música ou história?");
+                repeat("Você disse: " + text + ". Interessante! Quer uma piada, curiosidade, música ou história?", pick("Confused", "Uncertain", "Suggest", "Acknowledge"), "Explain");
         }
     }
 
@@ -522,7 +563,26 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
         else bonziImage.play(anims);
     }
 
-    private void sing() { say(pick(Persona.songs(this)), "HeadphonesContinued", "Congratulate"); }
+    /** O Bonzi canta as músicas originais, nota por nota; os outros recitam as deles. */
+    private void sing() {
+        if (Skin.character(this) == 0) {
+            java.util.List<Song> all = Song.all(this);
+            if (!all.isEmpty()) {
+                Song s = all.get(new java.util.Random().nextInt(all.size()));
+                if (sleeping) wake();
+                hidden = false;
+                bubble("♪ " + s.title + " ♪");
+                BonziVoice.sing(s);
+                bonziImage.play("HeadphonesContinued", "Congratulate");
+                return;
+            }
+        }
+        recite();
+    }
+
+    private void recite() { say(pick(Persona.songs(this)), "HeadphonesContinued", "Congratulate"); }
+
+    private void tellJoke() { say(pick(Persona.jokes(this)), pick("Explain2", "Explain3", "Explain4"), pick("Giggle", "PleasedHard", "Unbelievable")); }
 
     private void tellStory() { say(pick(Persona.stories(this)), "Read", "ReadReturn"); }
 
@@ -532,7 +592,7 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
     }
 
     private void sayGoodbye() {
-        say("Tchau! Eu sou o BonziBuddy. Volte sempre!", "Wave");
+        say("Tchau! Eu sou o BonziBuddy. Volte sempre!", "Wave", "BlowKiss");
         handler.postDelayed(() -> leave(6), 1500);
     }
 

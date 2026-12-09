@@ -38,7 +38,7 @@ public class JigsawActivity extends GameActivity {
     private static final int W = 960, H = 720, PICK_PHOTO = 1;
     private static final int[][] SIZES = {{4, 3}, {6, 4}, {8, 6}};
     private static final String[] SIZE_NAMES = {"4 x 3 (fácil)", "6 x 4 (médio)", "8 x 6 (original)"};
-    private static final int PICTURES = 4, PHOTO = 4;
+    private static final int PICTURES = 12, SCENES = 4, PHOTO = PICTURES;
 
     private Jigsaw game;
     private Bitmap picture;
@@ -180,10 +180,17 @@ public class JigsawActivity extends GameActivity {
         Bitmap b = Bitmap.createBitmap(W, H, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(b);
         Bitmap photo = pictureId == PHOTO ? BitmapFactory.decodeFile(photoFile().getPath()) : null;
+        if (pictureId >= SCENES && pictureId < PICTURES) { // desenhos dos livrinhos originais
+            try (java.io.InputStream in = getAssets().open("jogos/livro" + (pictureId - SCENES + 1) + ".jpg")) {
+                photo = BitmapFactory.decodeStream(in);
+            } catch (java.io.IOException e) {
+                pictureId = 0;
+            }
+        }
         if (photo != null) {
             c.drawBitmap(photo, null, new Rect(0, 0, W, H), new Paint(Paint.FILTER_BITMAP_FLAG));
         } else {
-            if (pictureId == PHOTO) pictureId = 0;
+            if (pictureId >= SCENES) pictureId = 0;
             int[] scenes = {Art.JUNGLE, Art.BEACH, Art.RUINS, Art.MOUNTAIN};
             Art.scene(scenes[pictureId]).paint(c, W, H);
             Drawable bonzi = BonziSprite.portrait(JigsawActivity.this, 0);

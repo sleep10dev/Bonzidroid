@@ -51,6 +51,7 @@ public class BonziSprite extends ImageView {
         pixels = new int[acs.width * acs.height];
         bitmap = Bitmap.createBitmap(acs.width, acs.height, Bitmap.Config.ARGB_8888);
         for (String n : acs.anims.keySet()) if (n.startsWith("Idle1") || n.startsWith("Idle2")) idles.add(n);
+        for (String n : EXTRA_IDLES) if (acs.anims.containsKey(n)) idles.add(n);
         show(rest());
         scheduleIdle();
     }
@@ -219,6 +220,9 @@ public class BonziSprite extends ImageView {
         nextIdle = 3000 + RND.nextInt(6000);
         postDelayed(tick, nextIdle);
     }
+
+    /** Poses soltas do original que voltam sozinhas ao repouso. */
+    private static final String[] EXTRA_IDLES = {"LookLeft", "LookRight", "LookUp", "Scout", "Wink", "Banana", "HandsBehind"};
 
     private void idle() {
         if (asleep || mouth >= 0) {

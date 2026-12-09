@@ -30,6 +30,8 @@ public class ChatTest {
         check(Chat.Intent.JIGSAW, "quebra-cabeça");
         check(Chat.Intent.BROWSER, "abrir a internet");
         check(Chat.Intent.OPTIONS, "opções");
+        check(Chat.Intent.SPEEDUP, "acelera meu celular", "speedup");
+        check(Chat.Intent.UPDATE, "tem atualização?", "procurar nova versão");
     }
 
     /** Antes "oi", "ola" e "hi" casavam no meio de outras palavras. */
