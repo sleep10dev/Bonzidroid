@@ -1,21 +1,40 @@
-# STATUS - Port BonziBuddy (Windows .exe) -> Android (.apk)
+# STATUS — Bonzidroid
 
-## Fase atual
-FASE 12 - Rodada final de melhorias possiveis sem Android Studio (concluida)
+**Versão 1.3 (versionCode 4) — rodada de memória e personalidade concluída em 2026-12-09.**
 
-## Concluido (resumo)
-- [x] Analise REA documentada (`analysis/reverse-engineering-report.md`)
-- [x] App Android nativo Java (`com.bonzibuddy.app`, minSdk 24, target/compileSdk 34, v2/1.1)
-- [x] Localizacao pt-BR + UX: layout ajustado, strings centralizadas, tratamento basico de TTS
-- [x] Conteudo offline expandido (piadas/curiosidades/historias/sortes/dicas)
-- [x] Build terminal-only (Gradle wrapper, JDK 21, SDK 34), `android.overridePathCheck=true`
-- [x] Limpeza de `build_manual*`
-- [x] Docs: `README.md`, `BUILD_REPORT.md`, `COMO_GERAR_APK.md`, `CHECKLIST_TESTE_DISPOSITIVO.md`, `STATUS.md`
+## APKs
+- Debug: `build/BonziBuddy-debug.apk` (1.3, target 35).
+- Release assinado: `build/BonziBuddy-1.3-release.apk` (chave própria).
+- Chave: `android/BonziBuddy/bonzi-release.jks` + `keystore.properties` (ambos fora do git;
+  **faça backup**, sem eles não há atualização do app publicado).
+- Anterior: `build/BonziBuddy-1.1-debug.apk`.
 
-## APK atual
-- `build/BonziBuddy-debug.apk` — 09/12/2026, ~38.993 bytes, verificado com `aapt dump badging` (debug).
+## Concluído
+- [x] Fase 0: auditoria, build reproduzível, ROADMAP.md
+- [x] Fase 1: 2 personagens, 4 skins, 4 fundos, prévia, persistência
+- [x] Fase 2: endereço, voltar/avançar, favoritos, histórico, até 6 abas, página inicial, privacidade
+- [x] Fase 3: Damas na Praia, Paciência do Bonzi (Klondike), Quebra-cabeça; offline
+- [x] 1.3: memória local (nome, preferências, histórico), humor/personalidade, 100+ conteúdos
+      sem repetição, comandos de memória, Tchau com TTS completo, IA das damas cancelável,
+      estado de tela persistido, `allowBackup=false`
+- [x] 1.3: lembrete diário opcional (notificação + reagendamento no boot), animação de presença,
+      piscar/boca falando, entrada por voz offline quando disponível, ícone adaptativo,
+      targetSdk 35 + insets, release assinado, sons sintetizados e expressões (rir/acenar/dormir)
 
-## Nao feito (fora do escopo possivel aqui)
-- Teste em dispositivo/emulador/ADB, testes instrumentados automatizados.
-- Funcionalidades originais Windows/ActiveX/MSAgent nao reproduziveis nativamente sem ativos/licencas originais.
-- Qualquer acao que exija Android Studio/UI (conforme restricao).
+## Testes executados
+- Unitários: 33, todos passam (Chat, Persona, Bag, conteúdo, memória textual, damas, paciência,
+  quebra-cabeça, endereço, listas).
+- Execução direta com JUnit em `~/…/bonzicheck2`: **OK (33 tests)**.
+- `./gradlew testDebugUnitTest` falha no runner (`ClassNotFoundException`) por causa do caminho
+  com acento/espaço (`Projeto Padrão`); o build `assembleDebug` conclui normalmente.
+- Lint vital do release: passou (`lintVitalRelease`).
+
+## Não testado
+- Aparelho físico; Android 7 a 13; áudio da voz (emulador sem som e sem hipervisor nesta máquina).
+- Partidas inteiras de damas e paciência pela tela (regras cobertas por testes unitários).
+- Memória em banco após morte de processo (testada por leitura, não instrumentada).
+
+## Pendências conhecidas
+- Projeto consolidado na raiz; a v1.1 foi preservada em `../Bonzidroid_legacy_v1.1`.
+- Falas antigas sem acento em telas secundárias; navegador sem downloads.
+- Tela pequena/tablet não verificadas; teste do microfone em aparelho real pendente.

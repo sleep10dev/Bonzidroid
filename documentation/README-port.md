@@ -3,14 +3,17 @@
 ## O que foi feito
 - Análise estática do `BonziBuddy432.exe` com REA (Ghidra + inspectores PE): identificação de formato, imports, recursos, strings e overlay.
 - Confirmação de que o .exe é um instalador **Smart Install Maker v5.03** (Delphi/KOL) contendo o pacote BonziBuddy432.
-- Reconstrução de um app Android nativo (Java/Android SDK) que preserva o conceito do BonziBuddy: personagem roxo animado, fala por TTS, piadas, fatos, músicas, histórias, fortuna e interação por texto.
+- Reconstrução de um app Android nativo (Java/Android SDK) que preserva o conceito do BonziBuddy:
+  personagem roxo animado, fala por TTS, piadas, fatos, músicas, histórias, fortuna, memória local,
+  humor, navegador com abas e três jogos offline.
 
 ## Projeto
 - Fonte Android: `android/BonziBuddy/`
 - APK debug: `build/BonziBuddy-debug.apk`
 - Pacote: `com.bonzibuddy.app`
-- minSdk 24 (Android 7.0) / targetSdk 34
-- Permissão: `INTERNET` (reservada; app funciona offline)
+- minSdk 24 (Android 7.0) / targetSdk 35
+- Versão 1.3 (versionCode 4)
+- Permissão: `INTERNET` (reservada; o app funciona offline, exceto o navegador)
 
 ## Como compilar (manual, sem Gradle)
 Pré-requisitos: JDK 17+ e Android SDK (build-tools 34.0.0, platform android-34).
@@ -36,7 +39,10 @@ Pré-requisitos: JDK 17+ e Android SDK (build-tools 34.0.0, platform android-34)
 - TTS usa o motor Android (`TextToSpeech`) em vez do Microsoft Speech/Agent.
 - Conteúdo (piadas/fatos/histórias/músicas) é original/recriado, não copiado dos arquivos `.nbd` proprietários.
 - Sem adware, sem spyware, sem coleta de dados, sem mudanças de homepage, sem servidores originais defuntos.
-- Funcionalidades originais não portadas (dependentes de Windows/ActiveX): checkers/solitaire/jigsaw originais, leitor de e-mail POP3/SMTP, navegador embutido, skins ActiveSkin, integração de registro Windows, "speedup", downloads/updates.
+- Funcionalidades originais ainda não portadas (dependentes de Windows/ActiveX): leitor de e-mail
+  POP3/SMTP, skins ActiveSkin originais, integração de registro Windows, "speedup", downloads/updates.
+- Navegador, Damas, Paciência e Quebra-cabeça já estão implementados na versão 1.3.
+- Memória/personalidade usam SQLite local e não enviam nada para a rede.
 - O instalador SIM contém o payload; a extração completa do payload SIM não foi automatizada (formato proprietário). A análise usou metadados/strings/recursos e carving de mídia.
 
 ## Aviso legal
