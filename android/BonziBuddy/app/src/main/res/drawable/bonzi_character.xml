@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp" android:height="260dp" android:viewportWidth="220" android:viewportHeight="260">
+    <!-- shadow -->
+    <path android:fillColor="#33000000" android:pathData="M40,238a70,14 0 1,0 140,0a70,14 0 1,0 -140,0"/>
+    <!-- body -->
+    <path android:fillColor="#7B3FA0" android:pathData="M60,120 C40,120 30,150 30,180 C30,220 55,235 110,235 C165,235 190,220 190,180 C190,150 180,120 160,120 Z"/>
+    <!-- belly -->
+    <path android:fillColor="#DCC8EE" android:pathData="M75,145 C65,150 58,175 60,195 C63,218 82,228 110,228 C138,228 157,218 160,195 C162,175 155,150 145,145 C130,135 90,135 75,145 Z"/>
+    <!-- head -->
+    <path android:fillColor="#7B3FA0" android:pathData="M110,25 C70,25 45,55 45,90 C45,130 70,150 110,150 C150,150 175,130 175,90 C175,55 150,25 110,25 Z"/>
+    <!-- ears -->
+    <path android:fillColor="#7B3FA0" android:pathData="M52,45 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
+    <path android:fillColor="#DCC8EE" android:pathData="M52,45 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <path android:fillColor="#7B3FA0" android:pathData="M168,45 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
+    <path android:fillColor="#DCC8EE" android:pathData="M168,45 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <!-- face -->
+    <path android:fillColor="#EBDCF6" android:pathData="M110,58 C85,58 68,78 68,100 C68,128 86,142 110,142 C134,142 152,128 152,100 C152,78 135,58 110,58 Z"/>
+    <!-- eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M92,88 m-12,0 a12,14 0 1,0 24,0 a12,14 0 1,0 -24,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M128,88 m-12,0 a12,14 0 1,0 24,0 a12,14 0 1,0 -24,0"/>
+    <path android:fillColor="#2D1B3D" android:pathData="M95,92 m-6,0 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"/>
+    <path android:fillColor="#2D1B3D" android:pathData="M131,92 m-6,0 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M97,89 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M133,89 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <!-- eyebrows -->
+    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M78,72 Q92,64 104,72"/>
+    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M116,72 Q128,64 142,72"/>
+    <!-- nose -->
+    <path android:fillColor="#A06BC2" android:pathData="M102,108 Q110,118 118,108 Q110,104 102,108 Z"/>
+    <!-- smile -->
+    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M92,124 Q110,136 128,124"/>
+    <!-- arms -->
+    <path android:strokeColor="#6A3490" android:strokeWidth="14" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M55,165 Q25,185 40,210"/>
+    <path android:strokeColor="#6A3490" android:strokeWidth="14" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M165,165 Q195,185 180,210"/>
+    <!-- hands -->
+    <path android:fillColor="#DCC8EE" android:pathData="M40,210 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
+    <path android:fillColor="#DCC8EE" android:pathData="M180,210 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
+    <!-- feet -->
+    <path android:fillColor="#DCC8EE" android:pathData="M82,232 C72,232 65,240 70,248 C75,254 95,254 100,246 C102,240 94,232 82,232 Z"/>
+    <path android:fillColor="#DCC8EE" android:pathData="M138,232 C126,232 118,240 120,246 C125,254 145,254 150,248 C155,240 148,232 138,232 Z"/>
+</vector>

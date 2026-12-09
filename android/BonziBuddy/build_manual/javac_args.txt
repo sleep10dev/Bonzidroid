@@ -1,0 +1,10 @@
+-source
+17
+-target
+17
+-classpath
+C:\Users\User\AppData\Local\Android\Sdk\PLATFO~2\ANDROI~1\android.jar
+-d
+C:\Users\User\DOCUME~1\PROJET~1\BONZI-~1\android\BONZIB~1\BUILD_~1\obj
+C:\Users\User\DOCUME~1\PROJET~1\BONZI-~1\android\BONZIB~1\app\src\main\java\com\BONZIB~1\app\MAINAC~1.JAV
+C:\Users\User\DOCUME~1\PROJET~1\BONZI-~1\android\BONZIB~1\BUILD_~1\gen\com\BONZIB~1\app\R6C26~1.JAV

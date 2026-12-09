@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BonziBuddy</string>
+    <string name="greeting">Hi! I\'m BonziBuddy! What can I do for you today?</string>
+    <string name="hint_input">Type something for Bonzi to say...</string>
+    <string name="btn_say">Say</string>
+    <string name="btn_joke">Joke</string>
+    <string name="btn_fact">Fun Fact</string>
+    <string name="btn_sing">Sing</string>
+    <string name="btn_story">Story</string>
+    <string name="btn_fortune">Fortune</string>
+    <string name="btn_about">About</string>
+    <string name="about_title">About BonziBuddy (Android Port)</string>
+    <string name="about_msg">BonziBuddy Android Port (REA)\n\nReconstructed from the original Windows installer (BonziBuddy432.exe, Smart Install Maker/Delphi/KOL wrapper; original app: VB6 + Microsoft Agent) via REA static analysis.\n\nThis Android version preserves the Bonzi assistant concept: animated purple buddy, text-to-speech, jokes, facts, songs and stories.\n\nLimitations: no original MSAgent engine, no legacy ActiveX/OCX, no adware/spyware/tracking, no defunct online services. No adware/spyware. TTS uses Android\'s built-in engine.</string>
+</resources>
+
