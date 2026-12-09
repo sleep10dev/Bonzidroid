@@ -44,19 +44,18 @@ O personagem e suas funcionalidades foram recriados do zero, sem executar o prog
 - [x] Leitor de e-mail (POP3/SMTP).
 - [x] 19 músicas originais cantadas pelo Bonzi, mais piadas e curiosidades do instalador.
 - [x] Ícone, mesas e desenhos originais extraídos do instalador.
-
-## 🚧 O que falta desenvolver
-
-- [ ] Testes em dispositivos Android físicos.
-- [x] Melhorar e ampliar as animações do personagem.
-- [ ] Desenvolver uma representação 3D mais próxima do BonziBuddy original.
-- [ ] Aprimorar a compatibilidade da entrada por voz offline.
-- [x] Implementar leitor de e-mail (POP3/SMTP).
-- [ ] Desenvolver skins mais próximas das originais.
 - [x] Implementar o utilitário Speedup.
 - [x] Desenvolver um sistema de atualização online.
 - [x] Investigar possibilidades de extração adicional dos recursos do instalador original.
 - [x] Melhorar e expandir os jogos.
+- [x] Implementar leitor de e-mail (POP3/SMTP). 
+- [x] Melhorar e ampliar as animações do personagem.
+
+## 🚧 O que falta desenvolver
+- [ ] Testes em dispositivos Android físicos.
+- [ ] Desenvolver uma representação 3D mais próxima do BonziBuddy original.
+- [ ] Aprimorar a compatibilidade da entrada por voz offline.
+- [ ] Desenvolver skins mais próximas das originais.
 - [ ] Realizar testes gerais de estabilidade e compatibilidade.
 
 ## 📊 Progresso do projeto
