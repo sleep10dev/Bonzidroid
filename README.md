@@ -32,14 +32,6 @@ Este projeto surgiu da análise do instalador original e tem como objetivo traze
 | Android alvo | 14 |
 | Funcionamento | Offline |
 
-## Instalação
-
-1. Acesse a pasta `build/` do projeto.
-2. Localize o arquivo `BonziBuddy-debug.apk`.
-3. Baixe o arquivo para seu celular Android.
-4. Abra o arquivo baixado.
-5. Caso solicitado, permita a instalação de aplicativos dessa origem.
-6. Conclua a instalação e abra o BonziBuddy.
 
 **Pronto!** Agora você pode usar o BonziBuddy no seu Android.
 
