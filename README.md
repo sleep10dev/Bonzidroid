@@ -1,4 +1,4 @@
-# 💜 BonziBuddy para Android
+# 💜 Bonzidroid 
 
 Uma recriação moderna do clássico **BonziBuddy**, desenvolvida nativamente para Android em Java.
 
