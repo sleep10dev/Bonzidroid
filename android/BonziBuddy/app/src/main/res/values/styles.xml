@@ -4,5 +4,10 @@
         <item name="android:colorPrimaryDark">@color/purple_700</item>
         <item name="android:colorAccent">@color/purple_500</item>
         <item name="android:windowBackground">@color/bg</item>
+        <item name="android:alertDialogTheme">@style/Theme.BonziBuddy.Dialog</item>
+    </style>
+    <style name="Theme.BonziBuddy.Dialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#0A246A</item>
+        <item name="android:windowBackground">@drawable/dialog_classic</item>
     </style>
 </resources>

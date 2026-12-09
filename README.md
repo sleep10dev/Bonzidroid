@@ -138,3 +138,14 @@ A licença não concede direitos sobre a marca BonziBuddy ou materiais de tercei
 **Status:** Em desenvolvimento 🚧
 
 **BonziBuddy para Android** — Um clássico revisitado para uma nova plataforma. 🦍💜
+
+---
+
+## Novidades da 1.4
+
+- Bonzi, Peedy e Merlin originais em pixels, cada um com voz e falas próprias.
+- Voz robótica offline, entrada por microfone e leitor de e-mail (POP3/SMTP).
+- Navegador, jogos e skins.
+
+Os personagens `.acs` pertencem à BONZI Software e à Microsoft. O APK da 1.4 inclui o
+[eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL v3) e é distribuído sob a GPL v3.

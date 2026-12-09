@@ -1,42 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Bonzi: gorila roxo de braços cruzados (arte própria, inspirada na pose clássica). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="220dp" android:height="260dp" android:viewportWidth="220" android:viewportHeight="260">
-    <!-- shadow -->
-    <path android:fillColor="#33000000" android:pathData="M40,238a70,14 0 1,0 140,0a70,14 0 1,0 -140,0"/>
-    <!-- body -->
-    <path android:fillColor="#7B3FA0" android:pathData="M60,120 C40,120 30,150 30,180 C30,220 55,235 110,235 C165,235 190,220 190,180 C190,150 180,120 160,120 Z"/>
-    <!-- belly -->
-    <path android:fillColor="#DCC8EE" android:pathData="M75,145 C65,150 58,175 60,195 C63,218 82,228 110,228 C138,228 157,218 160,195 C162,175 155,150 145,145 C130,135 90,135 75,145 Z"/>
-    <!-- head -->
-    <path android:fillColor="#7B3FA0" android:pathData="M110,25 C70,25 45,55 45,90 C45,130 70,150 110,150 C150,150 175,130 175,90 C175,55 150,25 110,25 Z"/>
-    <!-- ears -->
-    <path android:fillColor="#7B3FA0" android:pathData="M52,45 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
-    <path android:fillColor="#DCC8EE" android:pathData="M52,45 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
-    <path android:fillColor="#7B3FA0" android:pathData="M168,45 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
-    <path android:fillColor="#DCC8EE" android:pathData="M168,45 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
-    <!-- face -->
-    <path android:fillColor="#EBDCF6" android:pathData="M110,58 C85,58 68,78 68,100 C68,128 86,142 110,142 C134,142 152,128 152,100 C152,78 135,58 110,58 Z"/>
-    <!-- eyes -->
-    <path android:fillColor="#FFFFFF" android:pathData="M92,88 m-12,0 a12,14 0 1,0 24,0 a12,14 0 1,0 -24,0"/>
-    <path android:fillColor="#FFFFFF" android:pathData="M128,88 m-12,0 a12,14 0 1,0 24,0 a12,14 0 1,0 -24,0"/>
-    <path android:fillColor="#2D1B3D" android:pathData="M95,92 m-6,0 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"/>
-    <path android:fillColor="#2D1B3D" android:pathData="M131,92 m-6,0 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"/>
-    <path android:fillColor="#FFFFFF" android:pathData="M97,89 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
-    <path android:fillColor="#FFFFFF" android:pathData="M133,89 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
-    <!-- eyebrows -->
-    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M78,72 Q92,64 104,72"/>
-    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M116,72 Q128,64 142,72"/>
-    <!-- nose -->
-    <path android:fillColor="#A06BC2" android:pathData="M102,108 Q110,118 118,108 Q110,104 102,108 Z"/>
-    <!-- smile -->
-    <path android:strokeColor="#5E2D91" android:strokeWidth="3" android:fillColor="#00000000" android:pathData="M92,124 Q110,136 128,124"/>
-    <!-- arms -->
-    <path android:strokeColor="#6A3490" android:strokeWidth="14" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M55,165 Q25,185 40,210"/>
-    <path android:strokeColor="#6A3490" android:strokeWidth="14" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M165,165 Q195,185 180,210"/>
-    <!-- hands -->
-    <path android:fillColor="#DCC8EE" android:pathData="M40,210 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
-    <path android:fillColor="#DCC8EE" android:pathData="M180,210 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
-    <!-- feet -->
-    <path android:fillColor="#DCC8EE" android:pathData="M82,232 C72,232 65,240 70,248 C75,254 95,254 100,246 C102,240 94,232 82,232 Z"/>
-    <path android:fillColor="#DCC8EE" android:pathData="M138,232 C126,232 118,240 120,246 C125,254 145,254 150,248 C155,240 148,232 138,232 Z"/>
+    <path android:fillColor="#33000000" android:pathData="M30,246a80,11 0 1,0 160,0a80,11 0 1,0 -160,0"/>
+    <!-- pés -->
+    <path android:strokeColor="#3E1663" android:strokeWidth="2.5" android:pathData="M100,240 C100,222 84,216 64,220 C44,222 28,232 30,242 C32,252 52,254 72,252 C90,251 100,250 100,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="214" android:endX="0" android:endY="254" android:startColor="#B272DC" android:endColor="#7A35AE"/>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#3E1663" android:strokeWidth="2.5" android:pathData="M120,240 C120,222 136,216 156,220 C176,222 192,232 190,242 C188,252 168,254 148,252 C130,251 120,250 120,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="214" android:endX="0" android:endY="254" android:startColor="#B272DC" android:endColor="#7A35AE"/>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#3E1663" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M42,236 L38,246 M54,234 L51,248 M178,236 L182,246 M166,234 L169,248"/>
+    <!-- corpo -->
+    <path android:strokeColor="#3E1663" android:strokeWidth="2.5" android:pathData="M110,108 C66,104 40,124 40,160 C40,205 62,232 110,232 C158,232 180,205 180,160 C180,124 154,104 110,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="95" android:centerY="145" android:gradientRadius="100" android:startColor="#A95BDB" android:endColor="#5C2190"/>
+        </aapt:attr>
+    </path>
+    <!-- barriga -->
+    <path android:fillColor="#CDA2E8" android:pathData="M110,172 C82,172 68,188 68,204 C68,220 86,228 110,228 C134,228 152,220 152,204 C152,188 138,172 110,172 Z"/>
+    <path android:strokeColor="#9A68BE" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M106,210 Q110,214 114,210"/>
+    <!-- braços cruzados -->
+    <path android:strokeColor="#3E1663" android:strokeWidth="33" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M168,132 C192,152 188,182 160,182 L96,176"/>
+    <path android:strokeColor="#7D36B4" android:strokeWidth="28" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M168,132 C192,152 188,182 160,182 L96,176"/>
+    <path android:strokeColor="#3E1663" android:strokeWidth="33" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M52,132 C28,152 30,180 60,178 L126,160"/>
+    <path android:strokeColor="#9A4CCF" android:strokeWidth="28" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M52,132 C28,152 30,180 60,178 L126,160"/>
+    <path android:strokeColor="#3E1663" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M130,150 Q141,152 138,160 M132,160 Q142,162 136,169 M128,168 Q136,172 129,175"/>
+    <!-- orelhas -->
+    <path android:fillColor="#7D36B4" android:strokeColor="#3E1663" android:strokeWidth="2.5" android:pathData="M40,78a14,16 0 1,0 28,0a14,16 0 1,0 -28,0 M152,78a14,16 0 1,0 28,0a14,16 0 1,0 -28,0"/>
+    <path android:fillColor="#CDA2E8" android:pathData="M45,79a8,10 0 1,0 16,0a8,10 0 1,0 -16,0 M159,79a8,10 0 1,0 16,0a8,10 0 1,0 -16,0"/>
+    <!-- cabeça com topete -->
+    <path android:strokeColor="#3E1663" android:strokeWidth="2.5" android:strokeLineJoin="round" android:pathData="M110,134 C74,134 54,112 54,80 C54,48 74,26 98,22 C96,14 100,6 106,3 C106,10 109,13 113,14 C114,9 118,6 124,6 C120,12 121,18 123,22 C148,27 166,48 166,80 C166,112 146,134 110,134 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="95" android:centerY="52" android:gradientRadius="90" android:startColor="#B168E2" android:endColor="#64279A"/>
+        </aapt:attr>
+    </path>
+    <!-- máscara dos olhos -->
+    <path android:fillColor="#CDA2E8" android:pathData="M110,54 C102,40 74,44 74,70 C74,88 90,96 110,94 C130,96 146,88 146,70 C146,44 118,40 110,54 Z"/>
+    <!-- focinho -->
+    <path android:strokeColor="#8A52B2" android:strokeWidth="1.5" android:pathData="M110,80 C84,80 68,92 68,106 C68,122 86,130 110,130 C134,130 152,122 152,106 C152,92 136,80 110,80 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="80" android:endX="0" android:endY="130" android:startColor="#E6CBF6" android:endColor="#C090DE"/>
+        </aapt:attr>
+    </path>
+    <!-- olhos -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#3E1663" android:strokeWidth="1.5" android:pathData="M82,66a12,16 0 1,0 24,0a12,16 0 1,0 -24,0 M114,66a12,16 0 1,0 24,0a12,16 0 1,0 -24,0"/>
+    <path android:fillColor="#1A0B26" android:pathData="M92,69a5.5,8 0 1,0 11,0a5.5,8 0 1,0 -11,0 M117,69a5.5,8 0 1,0 11,0a5.5,8 0 1,0 -11,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M97,65a2.2,2.6 0 1,0 4.4,0a2.2,2.6 0 1,0 -4.4,0 M122,65a2.2,2.6 0 1,0 4.4,0a2.2,2.6 0 1,0 -4.4,0"/>
+    <!-- sobrancelhas -->
+    <path android:strokeColor="#3E1663" android:strokeWidth="4.5" android:strokeLineCap="round" android:pathData="M76,50 Q88,38 102,47 M118,47 Q132,38 144,50"/>
+    <!-- narinas -->
+    <path android:fillColor="#4A1F70" android:pathData="M99,89a4,3 0 1,0 8,0a4,3 0 1,0 -8,0 M113,89a4,3 0 1,0 8,0a4,3 0 1,0 -8,0"/>
+    <!-- sorriso -->
+    <path android:fillColor="#5A0F2E" android:strokeColor="#3E1663" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M82,102 Q110,112 138,102 Q132,126 110,126 Q88,126 82,102 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M87,104.5 Q110,113 133,104.5 L130.500,110.5 Q110,118 89.500,110.5 Z"/>
 </vector>

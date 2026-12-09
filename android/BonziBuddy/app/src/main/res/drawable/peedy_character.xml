@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Peedy: papagaio verde, segundo personagem do instalador original (arte própria). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="220dp" android:height="260dp" android:viewportWidth="220" android:viewportHeight="260">
+    <path android:fillColor="#33000000" android:pathData="M40,247a70,10 0 1,0 140,0a70,10 0 1,0 -140,0"/>
+    <!-- cauda -->
+    <path android:fillColor="#1C7A34" android:strokeColor="#0D4A1C" android:strokeWidth="2.5" android:pathData="M120,200 C150,215 172,236 186,246 C164,250 130,242 108,226 Z"/>
+    <path android:fillColor="#D8382A" android:pathData="M150,224 C164,232 176,240 186,246 C172,248 156,245 142,240 Z"/>
+    <!-- pés -->
+    <path android:strokeColor="#E08A1E" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M90,222 L88,240 M88,240 L72,246 M88,240 L88,249 M88,240 L104,246 M128,222 L130,240 M130,240 L114,246 M130,240 L130,249 M130,240 L146,246"/>
+    <!-- corpo -->
+    <path android:strokeColor="#0D4A1C" android:strokeWidth="2.5" android:pathData="M110,108 C72,108 58,140 58,172 C58,206 80,228 110,228 C140,228 162,206 162,172 C162,140 148,108 110,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="95" android:centerY="150" android:gradientRadius="95" android:startColor="#5FD45A" android:endColor="#1F8A38"/>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#D4F08A" android:pathData="M110,140 C90,140 80,160 80,180 C80,204 94,220 110,220 C126,220 140,204 140,180 C140,160 130,140 110,140 Z"/>
+    <!-- asas -->
+    <path android:fillColor="#249643" android:strokeColor="#0D4A1C" android:strokeWidth="2.5" android:strokeLineJoin="round" android:pathData="M68,130 C44,140 36,172 44,204 C52,200 56,196 58,190 C62,196 66,196 72,190 C78,168 78,146 68,130 Z"/>
+    <path android:fillColor="#249643" android:strokeColor="#0D4A1C" android:strokeWidth="2.5" android:strokeLineJoin="round" android:pathData="M152,130 C176,140 184,172 176,204 C168,200 164,196 162,190 C158,196 154,196 148,190 C142,168 142,146 152,130 Z"/>
+    <!-- cabeça e topete -->
+    <path android:strokeColor="#0D4A1C" android:strokeWidth="2.5" android:strokeLineJoin="round" android:pathData="M110,128 C78,128 60,106 60,78 C60,52 76,34 98,30 C92,20 92,10 98,4 C102,12 106,16 110,18 C112,10 118,4 126,4 C122,14 122,24 124,30 C146,35 160,54 160,78 C160,106 142,128 110,128 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="98" android:centerY="56" android:gradientRadius="85" android:startColor="#6EE065" android:endColor="#238F3C"/>
+        </aapt:attr>
+    </path>
+    <!-- olhos -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#0D4A1C" android:strokeWidth="2" android:pathData="M76,66a16,19 0 1,0 32,0a16,19 0 1,0 -32,0 M112,66a16,19 0 1,0 32,0a16,19 0 1,0 -32,0"/>
+    <path android:fillColor="#101810" android:pathData="M91,69a6,8 0 1,0 12,0a6,8 0 1,0 -12,0 M117,69a6,8 0 1,0 12,0a6,8 0 1,0 -12,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M97,65a2.4,2.8 0 1,0 4.8,0a2.4,2.8 0 1,0 -4.8,0 M123,65a2.4,2.8 0 1,0 4.8,0a2.4,2.8 0 1,0 -4.8,0"/>
+    <!-- bico -->
+    <path android:fillColor="#D97A12" android:strokeColor="#7A4204" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M96,104 Q110,124 124,104 Z"/>
+    <path android:strokeColor="#7A4204" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M110,78 C92,80 84,92 86,104 C96,102 104,108 110,120 C116,108 124,102 134,104 C136,92 128,80 110,78 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="78" android:endX="0" android:endY="120" android:startColor="#FFE14A" android:endColor="#F5981E"/>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#7A4204" android:pathData="M102,88a2.2,2 0 1,0 4.4,0a2.2,2 0 1,0 -4.4,0 M114,88a2.2,2 0 1,0 4.4,0a2.2,2 0 1,0 -4.4,0"/>
+</vector>
