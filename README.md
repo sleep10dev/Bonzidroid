@@ -1,26 +1,25 @@
-# BonziDroid
+# BonziBuddy para Android 🦍
 
 Uma recriação moderna do clássico **BonziBuddy**, o famoso gorila roxo que conversa, conta piadas e interage com o usuário. Desenvolvido para Android, com funcionamento offline e sem os componentes indesejados do programa original.
 
-> **Importante:** este projeto não executa nem utiliza o programa original do Windows. O personagem e suas funcionalidades foram recriados nativamente para Android.
+> **Importante:** este projeto não executa o programa original do Windows. O personagem e suas funcionalidades foram recriados nativamente para Android.
 
 ## Sobre o projeto
 
-O BonziBuddy original foi desenvolvido para Windows e depende de tecnologias que não são compatíveis com Android.
+O BonziBuddy original foi desenvolvido para Windows e utiliza tecnologias incompatíveis com Android.
 
 Este projeto surgiu da análise do instalador original e tem como objetivo trazer uma nova versão do assistente para dispositivos Android, preservando sua proposta e personalidade.
 
 ## Funcionalidades
 
 - 🦍 Personagem roxo animado com balões de fala.
-- 🗣️ Voz usando o sistema de fala do Android (TTS).
+- 🗣️ Voz utilizando o sistema de fala do Android.
 - 💬 Conversas por texto.
 - 😂 Piadas e curiosidades.
 - 📖 Histórias e músicas.
 - 🔮 Previsões e dicas.
 - ⏰ Saudações automáticas conforme o horário.
-- 📤 Compartilhamento das respostas.
-- 📱 Interface nativa para Android.
+- 📤 Compartilhamento de respostas.
 - 📴 Funcionamento 100% offline.
 
 ## Informações técnicas
@@ -29,48 +28,24 @@ Este projeto surgiu da análise do instalador original e tem como objetivo traze
 |---|---|
 | Pacote | `com.bonzibuddy.app` |
 | Linguagem | Java |
-| Android mínimo | 7.0 (API 24) |
-| Android alvo | 14 (API 34) |
+| Android mínimo | 7.0 |
+| Android alvo | 14 |
 | Funcionamento | Offline |
-
-## Estrutura do projeto
-
-```text
-bonzi-android-port/
-├── android/BonziBuddy/  # Aplicativo Android
-├── build/               # APK compilado
-├── analysis/            # Análise do programa original
-├── assets/extracted/    # Recursos extraídos
-├── documentation/       # Documentação
-└── STATUS.md            # Estado do projeto
-```
 
 ## Instalação
 
-1. Acesse a pasta `build/`.
-2. Transfira `BonziBuddy-debug.apk` para seu celular.
-3. Instale o aplicativo.
+1. Acesse a pasta `build/` do projeto.
+2. Localize o arquivo `BonziBuddy-debug.apk`.
+3. Baixe o arquivo para seu celular Android.
+4. Abra o arquivo baixado.
+5. Caso solicitado, permita a instalação de aplicativos dessa origem.
+6. Conclua a instalação e abra o BonziBuddy.
 
-Também é possível instalar pelo ADB:
-
-```bash
-adb install -r build/BonziBuddy-debug.apk
-```
-
-## Compilação
-
-O projeto pode ser compilado pelo Gradle:
-
-```bash
-cd android/BonziBuddy
-./gradlew assembleDebug
-```
-
-Instruções alternativas de compilação estão disponíveis em [README-port.md](documentation/README-port.md).
+**Pronto!** Agora você pode usar o BonziBuddy no seu Android.
 
 ## Limitações atuais
 
-Alguns recursos do BonziBuddy original não estão presentes nesta versão, principalmente aqueles que dependiam exclusivamente do Windows.
+Alguns recursos do BonziBuddy original ainda não estão disponíveis nesta versão:
 
 - Não utiliza o personagem 3D original.
 - A voz é gerada pelo Android.
@@ -80,7 +55,7 @@ Alguns recursos do BonziBuddy original não estão presentes nesta versão, prin
 
 ## Licença
 
-Este projeto utiliza a licença **MIT**. Você pode consultar, modificar e distribuir o código, respeitando os termos da licença.
+Este projeto utiliza a licença **MIT**. O código pode ser utilizado, modificado e distribuído respeitando os termos da licença.
 
 Consulte o arquivo [LICENSE](LICENSE) para mais informações.
 
@@ -88,7 +63,7 @@ Consulte o arquivo [LICENSE](LICENSE) para mais informações.
 
 ## Créditos e análise
 
-O projeto foi desenvolvido com base em estudos do instalador original do BonziBuddy 4, utilizando ferramentas de análise de software.
+O projeto foi desenvolvido com base em estudos do instalador original do BonziBuddy 4.
 
 Para mais detalhes técnicos, consulte o [relatório de engenharia reversa](analysis/reverse-engineering-report.md).
 
