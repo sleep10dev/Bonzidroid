@@ -1,4 +1,4 @@
-# BonziBuddy para Android 🦍
+# Bonzidroid
 
 Uma recriação moderna do clássico **BonziBuddy**, o famoso gorila roxo que conversa, conta piadas e interage com o usuário. Desenvolvido para Android, com funcionamento offline e sem os componentes indesejados do programa original.
 
