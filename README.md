@@ -52,7 +52,7 @@ O personagem e suas funcionalidades foram recriados para Android, sem executar o
 
 ## 🚧 O que falta desenvolver
 
-- [ ] Investigar alternativas para reproduzir as músicas originais nota por nota.
+- [x] Investigar alternativas para reproduzir as músicas originais nota por nota.
 - [ ] Investigar a extração completa do payload do instalador original.
 - [ ] Ampliar os testes de compatibilidade e estabilidade.
 - [ ] Aprimorar as animações e interações dos personagens.

@@ -1,5 +1,9 @@
 <resources>
     <string name="app_name">BonziBuddy</string>
+    <string name="read_aloud">Bonzi, leia isto</string>
+    <string name="sc_joke">Contar piada</string>
+    <string name="sc_song">Cantar</string>
+    <string name="sc_fact">Curiosidade</string>
     <string name="greeting">Oi! Eu sou o BonziBuddy! O que você quer que eu faça hoje?</string>
     <string name="hint_input">Digite algo para o Bonzi falar...</string>
     <string name="btn_say">Falar</string>

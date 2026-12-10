@@ -125,6 +125,13 @@ final class Phrases {
     static final String[] TIPS = {
         "Dica: toque no meu rosto para uma fala surpresa!",
         "Dica: digite piada, curiosidade, cantar, história, sorte ou hora.",
+        "Dica: diga meu nome é, e o seu nome. Eu não esqueço!",
+        "Dica: peça me lembra de beber água em 10 minutos.",
+        "Dica: diga lembrete diário às 9, e eu te chamo todo dia.",
+        "Dica: diga anota, e o que você quer guardar.",
+        "Dica: pergunte quanto é 15% de 200. Eu sou bom de conta!",
+        "Dica: pergunte o que é um gorila, e eu procuro na Wikipédia.",
+        "Dica: em outro app, selecione um texto e escolha Bonzi, leia isto.",
         "Dica: eu funciono offline, sem anúncios e sem rastreamento.",
         "Dica: digite qualquer coisa e eu vou falar em voz alta.",
         "Dica: escreva compartilhar para abrir o menu de compartilhamento."

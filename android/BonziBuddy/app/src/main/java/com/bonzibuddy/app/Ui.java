@@ -24,7 +24,19 @@ public final class Ui {
 
     public static int dp(float v) { return Math.round(v * Art.D); }
 
-    public static String pick(String... options) { return options[RND.nextInt(options.length)]; }
+    private static final java.util.ArrayDeque<String> RECENT = new java.util.ArrayDeque<>();
+
+    /** Sorteia evitando o que saiu há pouco. */
+    public static String pick(String... options) {
+        java.util.List<String> fresh = new java.util.ArrayList<>(java.util.Arrays.asList(options));
+        // da mais recente para a mais antiga, enquanto sobrar o que sortear
+        for (String old : RECENT) if (fresh.size() > 1) fresh.remove(old);
+        String s = fresh.get(RND.nextInt(fresh.size()));
+        RECENT.remove(s);
+        RECENT.addFirst(s);
+        if (RECENT.size() > 300) RECENT.removeLast();
+        return s;
+    }
 
     public static LinearLayout.LayoutParams lp(int w, int h, float weight) {
         return new LinearLayout.LayoutParams(w, h, weight);

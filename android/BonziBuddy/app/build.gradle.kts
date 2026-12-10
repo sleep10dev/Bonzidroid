@@ -5,7 +5,7 @@ plugins {
 }
 
 // Assinatura de release: crie android/BonziBuddy/keystore.properties (fora do controle de versão)
-// com storeFile, storePassword, keyAlias e keyPassword. Sem ele, o release sai sem assinatura.
+// com storeFile, storePassword, keyAlias e keyPassword. Sem ele, o release usa a chave de depuração.
 val keystoreFile = rootProject.file("keystore.properties")
 val keystoreProps = Properties().apply {
     if (keystoreFile.exists()) keystoreFile.inputStream().use { load(it) }
@@ -18,8 +18,8 @@ android {
         applicationId = "com.bonzibuddy.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 7
-        versionName = "1.6"
+        versionCode = 8
+        versionName = "1.7"
     }
     signingConfigs {
         // Mesma chave pública de depuração dos APKs já distribuídos, para atualizar sem desinstalar.
@@ -36,8 +36,11 @@ android {
     }
     buildTypes {
         release {
-            isMinifyEnabled = false
-            signingConfig = signingConfigs.findByName("release")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // Sem chave própria, usa a dos APKs já distribuídos, para atualizar sem desinstalar.
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
     }
     compileOptions {

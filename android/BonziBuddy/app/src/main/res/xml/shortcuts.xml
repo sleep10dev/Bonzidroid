@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="piada" android:shortcutShortLabel="@string/sc_joke" android:icon="@mipmap/ic_launcher">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.bonzibuddy.app" android:targetClass="com.bonzibuddy.app.MainActivity">
+            <extra android:name="comando" android:value="JOKE" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="cantar" android:shortcutShortLabel="@string/sc_song" android:icon="@mipmap/ic_launcher">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.bonzibuddy.app" android:targetClass="com.bonzibuddy.app.MainActivity">
+            <extra android:name="comando" android:value="SONG" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="curiosidade" android:shortcutShortLabel="@string/sc_fact" android:icon="@mipmap/ic_launcher">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.bonzibuddy.app" android:targetClass="com.bonzibuddy.app.MainActivity">
+            <extra android:name="comando" android:value="FACT" />
+        </intent>
+    </shortcut>
+</shortcuts>

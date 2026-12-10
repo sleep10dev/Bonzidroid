@@ -57,7 +57,7 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
     private String bubbleText = "", draft = "";
     private String appliedLook = "";
 
-    private static final int REQ_MIC = 1;
+    private static final int REQ_MIC = 1, REQ_NOTIFY = 2;
     private BonziEars ears;
     private boolean checkingUpdate;
     private Skin skin;
@@ -82,7 +82,35 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
             speechBubble.setVisibility(View.INVISIBLE);
             bonziImage.play("Show");
         }
-        BonziVoice.init(this, () -> handler.postDelayed(this::doInitialGreeting, 3000));
+        Runnable first = savedInstanceState == null ? incoming(getIntent()) : null;
+        if (first != null) hasGreeted = true;
+        BonziVoice.init(this, () -> handler.postDelayed(first != null ? first : this::doInitialGreeting, first != null ? 1200 : 3000));
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        Runnable r = incoming(intent);
+        if (r != null) handler.postDelayed(r, 800);
+    }
+
+    /** Texto mandado por outro app ou atalho do ícone; null se for uma abertura normal. */
+    private Runnable incoming(Intent i) {
+        String action = String.valueOf(i.getAction());
+        CharSequence text = action.equals(Intent.ACTION_SEND) ? i.getCharSequenceExtra(Intent.EXTRA_TEXT)
+                : action.equals(Intent.ACTION_PROCESS_TEXT) ? i.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT) : null;
+        if (text != null && text.toString().trim().length() > 0) {
+            String all = text.toString().trim(), read = all.length() > 3000 ? all.substring(0, 3000) : all;
+            return () -> repeat(read, "Read", "ReadReturn");
+        }
+        String shortcut = i.getStringExtra("comando");
+        if (shortcut == null) return null;
+        switch (shortcut) {
+            case "JOKE": return this::tellJoke;
+            case "SONG": return this::sing;
+            case "FACT": return () -> say(pick(Phrases.FACTS), "Explain2", "Explain");
+            default: return null;
+        }
     }
 
     // ---- Montagem da tela -----------------------------------------------------------------
@@ -239,11 +267,11 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
         panelHost.addView(scroll, new FrameLayout.LayoutParams(MATCH, MATCH));
         if (which == PANEL_INTERACT) {
             grid(box, new String[]{"Cantar", "Contar piada", "Curiosidade", "Contar história",
-                            "Sorte", "Dançar", "Conversar", "E-mail", "Speedup", "Atualizar", "Sobre"},
+                            "Sorte", "Dançar", "Conversar", "E-mail", "Memória", "Speedup", "Atualizar", "Sobre"},
                     new Runnable[]{this::sing, this::tellJoke,
                             () -> say(pick(Phrases.FACTS), "Explain2", "Explain"), this::tellStory,
                             this::tellFortune, this::doDance, this::talk, () -> openGame(MailActivity.class),
-                            () -> openGame(SpeedupActivity.class), this::checkUpdate, this::showAbout});
+                            this::showMemory, () -> openGame(SpeedupActivity.class), this::checkUpdate, this::showAbout});
         } else if (which == PANEL_GAMES) {
             TextView t = Ui.text(this, "Vamos jogar! Qual vai ser?", 14, skin.label, Typeface.BOLD);
             t.setPadding(dp(8), dp(6), dp(8), dp(6));
@@ -430,6 +458,15 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
 
     private String greetingByTime() {
         int hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY);
+        String name = Memory.of(this).name();
+        if (!name.isEmpty()) {
+            String hi = (hour < 12 ? "Bom dia, " : hour < 18 ? "Boa tarde, " : "Boa noite, ") + name + "! ";
+            int love = Memory.of(this).affection();
+            if (love < -1) return hi + "Ainda estou um pouco magoado, mas vim assim mesmo.";
+            java.util.List<String> likes = Memory.of(this).list("gosto", 20);
+            if (!likes.isEmpty() && love >= 0 && Math.random() < .4) return hi + "Lembrei que você gosta de " + pick(likes.toArray(new String[0])) + "!";
+            return hi + (love > 2 ? "Que saudade, meu melhor amigo! O que vamos fazer?" : "Quer uma piada, um fato ou uma música?");
+        }
         if (hour < 12) return "Bom dia! Eu sou o BonziBuddy. Quer uma piada, um fato ou uma música?";
         if (hour < 18) return "Boa tarde! Eu sou o BonziBuddy. Como posso te animar agora?";
         return "Boa noite! Eu sou o BonziBuddy. Vamos conversar um pouco?";
@@ -456,6 +493,8 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
     }
 
     private void answer(String text) {
+        Memory.of(this).log("Você", text);
+        if (think(Brain.read(text))) return;
         switch (Chat.intent(text)) {
             case JOKE: tellJoke(); break;
             case FACT: say(pick(Phrases.FACTS), "Explain2", "Explain"); break;
@@ -484,6 +523,149 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
         }
     }
 
+    /** Memória, lembretes, contas e perguntas; false se não for nada disso. */
+    private boolean think(Brain b) {
+        Memory m = Memory.of(this);
+        switch (b.type) {
+            case SET_NAME:
+                m.set("nome", b.arg);
+                m.feel(1);
+                repeat("Prazer, " + b.arg + "! Nunca mais esqueço o seu nome.", "Greet");
+                break;
+            case GET_NAME:
+                if (m.name().isEmpty()) say("Você ainda não me contou! Diga: meu nome é, e o seu nome.", "Confused");
+                else repeat("Você é " + m.name() + "! Achou que eu ia esquecer?", "Pleased");
+                break;
+            case LIKE:
+                if (!m.list("gosto", 100).contains(b.arg)) m.add("gosto", b.arg);
+                repeat("Você gosta de " + b.arg + "! Anotei aqui na minha memória.", "Pleased");
+                break;
+            case LIKES: repeat(listing("Você gosta de: ", m.list("gosto", 20), "Ainda não sei do que você gosta. Me conta!"), "Think"); break;
+            case NOTE:
+                m.add("nota", b.arg);
+                repeat("Anotado: " + b.arg, "Write", "WriteReturn");
+                break;
+            case NOTES: repeat(listing("Suas anotações: ", m.list("nota", 20), "Você não tem nenhuma anotação."), "Read", "ReadReturn"); break;
+            case CLEAR_NOTES:
+                Ui.confirm(this, "Anotações", "Apagar todas as anotações?", () -> {
+                    m.clear("nota");
+                    say("Pronto, apaguei as anotações!");
+                });
+                break;
+            case FORGET: forget(); break;
+            case REMIND:
+                long at = b.when(System.currentTimeMillis());
+                Reminders.add(this, at, b.arg);
+                notifications("Combinado! Vou te lembrar " + when(at) + ": " + b.arg);
+                break;
+            case REMIND_HELP: say("Me diga quando! Por exemplo: me lembra de beber água em 10 minutos, ou me lembra de estudar às 15:30.", "Confused"); break;
+            case REMINDERS: {
+                java.util.List<String> all = new java.util.ArrayList<>();
+                for (Memory.Reminder r : m.reminders()) all.add(when(r.at) + ", " + r.text);
+                repeat(listing("Seus lembretes: ", all, "Você não tem nenhum lembrete."), "Read", "ReadReturn");
+                break;
+            }
+            case CLEAR_REMINDERS:
+                Reminders.clear(this);
+                say("Pronto, apaguei os lembretes!");
+                break;
+            case DAILY_ON:
+                m.set("diario", "" + b.clock);
+                Reminders.daily(this);
+                notifications("Todo dia, às " + String.format(PT, "%02d:%02d", b.clock / 60, b.clock % 60) + ", eu te chamo!");
+                break;
+            case DAILY_OFF:
+                Reminders.dailyOff(this);
+                say("Tá bom, não te chamo mais todo dia.", "Sad");
+                break;
+            case MATH: say("Dá " + Brain.math(b.arg) + "!", "Think"); break;
+            case DATE: say("Hoje é " + new SimpleDateFormat("EEEE, d 'de' MMMM 'de' yyyy", PT).format(new Date()) + "."); break;
+            case WIKI: lookUp(b.arg); break;
+            case SEARCH: openBrowser(b.arg); break;
+            case PRAISE:
+                m.feel(1);
+                say(pick("Assim eu fico roxo de vergonha!", "Você é demais! Também gosto de você!", "Obrigado! Ganhei o dia!"), pick("Pleased", "BlowKiss", "Hug"));
+                break;
+            case INSULT:
+                m.feel(-1);
+                say(pick("Poxa, assim você me magoa.", "Eu só queria ser seu amigo.", "Ei! Gorila também tem sentimentos!"), "Sad");
+                break;
+            default: return false;
+        }
+        return true;
+    }
+
+    private static String listing(String title, java.util.List<String> all, String none) {
+        return all.isEmpty() ? none : title + String.join("; ", all) + ".";
+    }
+
+    private static String when(long at) {
+        boolean today = android.text.format.DateUtils.isToday(at);
+        return new SimpleDateFormat(today ? "'hoje às' HH:mm" : "'dia' d/M 'às' HH:mm", PT).format(new Date(at));
+    }
+
+    /** Fala e, se o aparelho ainda não deixa, pede para mostrar notificações. */
+    private void notifications(String text) {
+        repeat(text, "Acknowledge");
+        if (android.os.Build.VERSION.SDK_INT >= 33
+                && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, REQ_NOTIFY);
+        } else if (!((android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE)).areNotificationsEnabled()) {
+            say("Guardei, mas as minhas notificações estão desligadas no Android. Ligue para eu te avisar!", "Sad");
+        }
+    }
+
+    private void lookUp(String subject) {
+        bubble("Deixa eu procurar...");
+        bonziImage.play("Search", "Think");
+        new Thread(() -> {
+            String found = null;
+            boolean ok = true;
+            try {
+                found = Wiki.about(subject);
+            } catch (Exception e) {
+                ok = false;
+                android.util.Log.w("Bonzi", "wikipédia", e);
+            }
+            String text = !ok ? "Não consegui procurar agora. Confira a Internet e tente de novo."
+                    : found == null ? "Não achei nada sobre isso na Wikipédia." : "Segundo a Wikipédia: " + found;
+            runOnUiThread(() -> {
+                if (!isFinishing() && !isDestroyed()) repeat(text, "Explain", "Explain2");
+            });
+        }).start();
+    }
+
+    private void showMemory() {
+        Memory m = Memory.of(this);
+        StringBuilder s = new StringBuilder("Nome: " + (m.name().isEmpty() ? "ainda não sei" : m.name()));
+        s.append("\nHumor: ").append(m.affection() > 2 ? "seu melhor amigo" : m.affection() < -1 ? "magoado" : "tranquilo");
+        section(s, "Você gosta de", m.list("gosto", 50));
+        section(s, "Anotações", m.list("nota", 50));
+        java.util.List<String> all = new java.util.ArrayList<>();
+        String daily = m.get("diario");
+        if (!daily.isEmpty()) all.add(String.format(PT, "todo dia às %02d:%02d", Integer.parseInt(daily) / 60, Integer.parseInt(daily) % 60));
+        for (Memory.Reminder r : m.reminders()) all.add(when(r.at) + ": " + r.text);
+        section(s, "Lembretes", all);
+        section(s, "Últimas conversas", m.list("conversa", 10));
+        new AlertDialog.Builder(this).setTitle("Memória do Bonzi").setMessage(s)
+                .setPositiveButton("OK", null).setNegativeButton("Esquecer tudo", (d, w) -> forget()).show();
+    }
+
+    private static void section(StringBuilder s, String title, java.util.List<String> all) {
+        if (all.isEmpty()) return;
+        s.append("\n\n").append(title).append(':');
+        for (String x : all) s.append("\n• ").append(x);
+    }
+
+    private void forget() {
+        Ui.confirm(this, "Esquecer tudo", "Apagar seu nome, gostos, anotações, lembretes e conversas?", () -> {
+            Reminders.clear(this);
+            Reminders.dailyOff(this);
+            Memory.of(this).forget();
+            say("Pronto! Minha memória está novinha. Oi, quem é você?", "Confused");
+        });
+    }
+
     // ---- Ouvir -----------------------------------------------------------------------------
 
     private void listen() {
@@ -508,6 +690,9 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
     @Override
     public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(code, permissions, results);
+        if (code == REQ_NOTIFY && results.length > 0 && results[0] != PackageManager.PERMISSION_GRANTED) {
+            say("Guardei, mas sem as notificações eu não consigo te avisar.", "Sad");
+        }
         if (code != REQ_MIC || results.length == 0) return;
         if (results[0] == PackageManager.PERMISSION_GRANTED) listen();
         else say("Sem o microfone eu não consigo te ouvir. Mas você pode digitar!");
@@ -550,7 +735,11 @@ public class MainActivity extends Activity implements TextView.OnEditorActionLis
         showHidden();
     }
 
-    private void say(String text, String... anims) { repeat(Persona.voiced(this, text), anims); }
+    private void say(String text, String... anims) {
+        String mine = Persona.voiced(this, text);
+        Memory.of(this).log(Persona.voiced(this, "Bonzi"), mine);
+        repeat(mine, anims);
+    }
 
     /** Como say, mas sem mexer nas palavras, que podem ser do usuário. */
     private void repeat(String text, String... anims) {

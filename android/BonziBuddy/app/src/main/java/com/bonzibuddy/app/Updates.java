@@ -28,12 +28,20 @@ final class Updates {
 
     /** A versão mais nova publicada, ou null se não houver nenhuma. Bloqueia: chamar fora da tela. */
     static Updates latest() throws IOException {
-        HttpURLConnection c = (HttpURLConnection)
-                new URL("https://api.github.com/repos/" + REPO + "/releases").openConnection();
+        try {
+            return newest(get("https://api.github.com/repos/" + REPO + "/releases"));
+        } catch (JSONException e) {
+            throw new IOException(e);
+        }
+    }
+
+    /** Texto de uma API, com limite de tempo e de tamanho. */
+    static String get(String url) throws IOException {
+        HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         try {
             c.setConnectTimeout(10000);
             c.setReadTimeout(10000);
-            c.setRequestProperty("Accept", "application/vnd.github+json");
+            c.setRequestProperty("Accept", "application/json");
             c.setRequestProperty("User-Agent", "Bonzidroid");
             if (c.getResponseCode() != 200) throw new IOException("HTTP " + c.getResponseCode());
             ByteArrayOutputStream out = new ByteArrayOutputStream();
@@ -41,9 +49,7 @@ final class Updates {
                 byte[] buf = new byte[8192];
                 for (int n; (n = in.read(buf)) > 0 && out.size() < 2_000_000; ) out.write(buf, 0, n);
             }
-            return newest(new String(out.toByteArray(), StandardCharsets.UTF_8));
-        } catch (JSONException e) {
-            throw new IOException(e);
+            return new String(out.toByteArray(), StandardCharsets.UTF_8);
         } finally {
             c.disconnect();
         }

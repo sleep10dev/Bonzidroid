@@ -52,3 +52,12 @@ formato compactado ainda não extraído. Por isso skins, fundos e personagens fo
 | Bonzi solto sobre o Windows | Bonzi sobre um cenário dentro do app | Sobreposição exigiria permissão especial |
 | Câmera no Jigsaw | Escolha de foto da galeria | Sem pedir permissão de câmera |
 | — | Dica e Espiar no Jigsaw, Desfazer e Dica na Paciência | Conveniência; não confirmadas no original |
+
+## Bloco 4 (1.7) — concluído em 2026-12-09
+
+- Integrações: "Bonzi, leia isto" ao compartilhar ou selecionar texto em outros apps; atalhos no ícone.
+- Inteligência: memória local em SQLite (nome, gostos, anotações, últimas 200 falas), humor,
+  lembretes e lembrete diário, contas, data e respostas da Wikipédia; sorteio sem repetição recente.
+- Otimização: release com R8 e recursos enxutos; memória de 202 para 136 MB no emulador.
+- Distribuição: versão 1.7; instala por cima da 1.6. Sem backup automático na nuvem.
+- Testes: 41 unitários e 4.000 toques aleatórios no emulador sem queda. Não testado em aparelho físico.
