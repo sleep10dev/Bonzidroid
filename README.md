@@ -1,20 +1,24 @@
+
 # 💜 Bonzidroid 
 
 Uma recriação moderna do clássico **BonziBuddy**, o famoso gorila roxo que conversa, conta piadas e interage com o usuário.
 
 Desenvolvido nativamente para Android em Java, o projeto busca trazer de volta a experiência do assistente original, com recursos modernos, personalidade e funcionamento offline.
 
-O personagem e suas funcionalidades foram recriados do zero, sem executar o programa original do Windows.
+O personagem e suas funcionalidades foram recriados para Android, sem executar o programa original do Windows.
 
 ---
 
 ## ✨ O que já foi desenvolvido
 
-- [x] Personagem Bonzi animado com balão de fala.
-- [x] Animações de piscar e movimento da boca.
-- [x] Animação de presença com respiração e balanço.
+- [x] Personagens Bonzi, Peedy e Merlin com animações ACS originais.
+- [x] Arte vetorial de reserva para os personagens.
+- [x] Animações de piscar, acenar, rir e dormir.
+- [x] Sincronização da boca com a fala.
 - [x] Sistema de voz utilizando TTS nativo do Android.
 - [x] Preferência por voz em português (pt-BR).
+- [x] Ajuste de velocidade e tom da voz, com prévia nas opções.
+- [x] Alternativa de voz clássica compatível com a licença do projeto.
 - [x] Conversas por texto.
 - [x] Entrada por voz com reconhecimento em português.
 - [x] Memória local utilizando SQLite.
@@ -22,68 +26,65 @@ O personagem e suas funcionalidades foram recriados do zero, sem executar o prog
 - [x] Personalidade e humor dinâmicos.
 - [x] Mais de 100 conteúdos em português.
 - [x] Piadas, curiosidades, histórias, músicas, sorte e dicas.
+- [x] Conteúdos personalizados para Bonzi, Peedy e Merlin.
 - [x] Saudação automática personalizada.
 - [x] Sistema de comandos de memória.
 - [x] Lembretes diários opcionais.
 - [x] Sons sintetizados e efeitos sonoros.
-- [x] Expressões de rir, acenar e dormir.
-- [x] Opções para personalizar sons.
+- [x] Expressões e poses especiais dos personagens.
 - [x] Compartilhamento de mensagens.
-- [x] Personagens e skins, incluindo Bonzi e Peedy.
-- [x] Personalização de fundos.
-- [x] Navegador integrado com abas e favoritos.
-- [x] Histórico e recursos de privacidade no navegador.
+- [x] Personagens, skins e fundos personalizáveis.
+- [x] Skins aprimoradas e mais próximas das originais do ActiveSkin.
+- [x] Navegador integrado com abas, favoritos e histórico.
+- [x] Recursos de privacidade no navegador.
+- [x] Correio do Bonzi com suporte a POP3 e SMTP.
+- [x] Armazenamento de senhas cifrado com Android Keystore.
+- [x] Correio do Bonzi testado com provedores reais.
 - [x] Jogo de Damas na Praia.
 - [x] Paciência do Bonzi.
-- [x] Quebra-cabeça.
+- [x] Quebra-cabeça com mesas e desenhos originais.
+- [x] Speedup para medição de internet e limpeza de arquivos temporários.
+- [x] Sistema de atualização por meio das releases do GitHub.
 - [x] Funcionamento offline das funcionalidades locais.
-- [x] Primeira versão release assinada.
-- [x] 33 testes unitários passando.
-- [x] Utilitário Speedup (mede a Internet e limpa o cache do app).
-- [x] Atualização online pelas releases do GitHub.
-- [x] Leitor de e-mail (POP3/SMTP).
-- [x] 19 músicas originais cantadas pelo Bonzi, mais piadas e curiosidades do instalador.
-- [x] Ícone, mesas e desenhos originais extraídos do instalador.
-- [x] Implementar o utilitário Speedup.
-- [x] Desenvolver um sistema de atualização online.
-- [x] Investigar possibilidades de extração adicional dos recursos do instalador original.
-- [x] Melhorar e expandir os jogos.
-- [x] Implementar leitor de e-mail (POP3/SMTP). 
-- [x] Melhorar e ampliar as animações do personagem.
+- [x] Aplicativo testado em dispositivos Android físicos.
+- [x] Versão 1.6 compilada e assinada.
+- [x] 46 testes unitários passando.
 
 ## 🚧 O que falta desenvolver
-- [ ] Testes em dispositivos Android físicos.
-- [ ] Desenvolver uma representação 3D mais próxima do BonziBuddy original.
-- [ ] Aprimorar a compatibilidade da entrada por voz offline.
-- [ ] Desenvolver skins mais próximas das originais.
-- [ ] Realizar testes gerais de estabilidade e compatibilidade.
+
+- [ ] Investigar alternativas para reproduzir as músicas originais nota por nota.
+- [ ] Investigar a extração completa do payload do instalador original.
+- [ ] Ampliar os testes de compatibilidade e estabilidade.
+- [ ] Aprimorar as animações e interações dos personagens.
+- [ ] Continuar expandindo os recursos e conteúdos do aplicativo.
 
 ## 📊 Progresso do projeto
 
-<escape>**Progresso estimado: 80%**</escape>
+**Progresso estimado: 95%**
 
-<escape>████████████████░░░░</escape> **80%**
+<escape>███████████████████░</escape> **95%**
 
 | Etapa | Progresso |
-|---|---:|
+| --- | ---: |
 | Estrutura Android | 100% |
-| Personagem e interface | 90% |
-| Animações e expressões | 80% |
-| Conversação e personalidade | 95% |
+| Personagens e interface | 100% |
+| Animações e expressões | 95% |
+| Conversação e personalidade | 100% |
 | Memória local | 100% |
-| Voz e reconhecimento | 85% |
+| Voz e reconhecimento | 100% |
 | Conteúdos e interações | 100% |
-| Navegador | 85% |
-| Jogos | 90% |
-| Personalização | 85% |
-| Testes e compatibilidade | 40% |
-| Recursos adicionais | 35% |
+| Navegador | 95% |
+| Correio do Bonzi | 100% |
+| Jogos | 100% |
+| Personalização | 100% |
+| Speedup e atualizações | 90% |
+| Testes e compatibilidade | 75% |
 
-<escape>**Concluído:** aproximadamente 80%</escape>
+**Concluído:** aproximadamente 95%.
 
-<escape>**Restante:** aproximadamente 20%</escape>
+**Restante:** aproximadamente 5%.
 
-*As porcentagens são estimativas gerais do desenvolvimento. Recursos incompletos, testes pendentes e funcionalidades ainda não implementadas são considerados no cálculo.*
+*As porcentagens são estimativas de desenvolvimento, considerando funcionalidades implementadas, limitações conhecidas e testes ainda pendentes. Não representam uma medição automática do código.*
 
 ---
 
@@ -91,31 +92,32 @@ O personagem e suas funcionalidades foram recriados do zero, sem executar o prog
 
 Trazer o BonziBuddy de volta aos dispositivos modernos, preservando sua personalidade e proposta original, mas com recursos adaptados ao Android.
 
-O objetivo é transformar o aplicativo em um assistente virtual interativo, divertido e personalizável, mantendo sua identidade clássica e oferecendo novas possibilidades.
+O objetivo é transformar o aplicativo em um assistente virtual interativo, divertido e personalizável, com diferentes personagens, jogos, ferramentas e possibilidades de interação.
 
 ---
 
 ## 🛠️ Informações técnicas
 
 | Item | Informação |
-|---|---|
+| --- | --- |
 | Plataforma | Android |
 | Linguagem | Java |
 | Pacote | `com.bonzibuddy.app` |
 | Android mínimo | 7.0 (API 24) |
 | Android alvo | 15 (API 35) |
-| Versão atual | 1.3 |
-| Version Code | 4 |
-| Testes unitários | 33 passando |
+| Versão atual | 1.6 |
+| Version Code | 7 |
+| Testes unitários | 46 passando |
 | Banco de dados | SQLite |
-| Funcionamento | Offline, exceto navegador |
+| Segurança | Android Keystore |
+| Funcionamento | Offline, com recursos online opcionais |
 
 ---
 
 ## 📦 Versões disponíveis
 
 - APK Debug: `build/BonziBuddy-debug.apk`
-- APK Release: `build/BonziBuddy-1.3-release.apk`
+- APK Release: `build/BonziBuddy-1.6-release.apk`
 
 ---
 
@@ -125,7 +127,7 @@ O objetivo é transformar o aplicativo em um assistente virtual interativo, dive
 - `ROADMAP.md` — Próximas etapas do projeto.
 - `STATUS.md` — Estado atual do desenvolvimento.
 - `documentation/` — Documentação técnica.
-- `analysis/` — Análise do instalador original.
+- `analysis/` — Análise de engenharia reversa.
 
 ---
 
@@ -143,13 +145,3 @@ A licença não concede direitos sobre a marca BonziBuddy ou materiais de tercei
 
 **BonziBuddy para Android** — Um clássico revisitado para uma nova plataforma. 🦍💜
 
----
-
-## Novidades da 1.4
-
-- Bonzi, Peedy e Merlin originais em pixels, cada um com voz e falas próprias.
-- Voz robótica offline, entrada por microfone e leitor de e-mail (POP3/SMTP).
-- Navegador, jogos e skins.
-
-Os personagens `.acs` pertencem à BONZI Software e à Microsoft. O APK da 1.4 inclui o
-[eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL v3) e é distribuído sob a GPL v3.
